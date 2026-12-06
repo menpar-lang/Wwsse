@@ -1,213 +1,1477 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>إذاعة ثانوية الشقيقة</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@600;700&family=Tajawal:wght@400;500;700&display=swap">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ثانوية الشقيقة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#000;--card:#0d0d0d;--line:#2a2a2a;--tx:#f3efe4;--mu:#9a968b;--ac:#d4a94a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-*{box-sizing:border-box}
-html,body{margin:0;background:#000;color:var(--tx);font-family:Tajawal,Tahoma,sans-serif;line-height:1.9}
-header{padding:36px 18px 26px;text-align:center;border-bottom:1px solid var(--line)}
-header h1{font-family:'Reem Kufi',Tahoma,serif;font-size:clamp(30px,7vw,52px);margin:0;color:var(--ac);line-height:1.3}
-header p{margin:6px 0 0;color:var(--mu)}
-header b{color:var(--tx)}
-main{max-width:960px;margin:0 auto;padding:22px 16px 40px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
-.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;color:var(--tx);text-decoration:none;cursor:pointer}
-.card:hover,.card:focus-visible{border-color:var(--ac);outline:none}
-.card .ic{font-size:26px}
-.card h3{margin:4px 0 0;font-size:19px;font-family:'Reem Kufi',Tahoma,serif}
-.card small{color:var(--mu)}
-.crumb{margin:0 0 14px;color:var(--mu);font-size:15px}
-.crumb a{color:var(--ac);text-decoration:none}
-h2{font-family:'Reem Kufi',Tahoma,serif;color:var(--ac);font-size:28px;margin:6px 0 14px}
-.bar{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
-button{font:inherit;background:var(--ac);color:#000;border:0;border-radius:8px;padding:8px 16px;font-weight:700;cursor:pointer}
-button.alt{background:transparent;color:var(--ac);border:1px solid var(--ac)}
-ol.list{list-style:none;margin:0;padding:0}
-ol.list li a{display:block;padding:12px 14px;border-bottom:1px solid var(--line);color:var(--tx);text-decoration:none}
-ol.list li a:hover{background:var(--card);color:var(--ac)}
-.bc{border:1px solid var(--line);border-radius:10px;padding:20px;margin-bottom:22px;background:var(--card)}
-.bc h2{margin-top:0}
-.seg{padding:12px 0;border-top:1px solid var(--line)}
-.seg h4{margin:0 0 2px;color:var(--ac);font-size:17px}
-.seg p{margin:0}
-.bc .hd{color:var(--mu);font-size:14px;margin:0 0 8px}
-footer{text-align:center;color:var(--mu);padding:24px 14px 34px;border-top:1px solid var(--line);font-size:15px}
-footer b{color:var(--tx)}
-.ph{display:none}
-@media print{
- @page{margin:16mm}
- html,body{background:#fff!important;color:#000!important}
- header,footer,.crumb,.bar,.card{border-color:#999}
- header{padding:0 0 10px}header h1,h2,.seg h4{color:#000!important}header p,.bc .hd{color:#333}
- .no-print{display:none!important}
- .bc{background:#fff;border:0;padding:0;margin:0;page-break-after:always;break-after:page}
- .bc:last-child{page-break-after:auto}
- .seg{border-color:#bbb;break-inside:avoid}
- .ph{display:block;text-align:center;font-size:13px;color:#333;border-bottom:1px solid #000;margin-bottom:10px;padding-bottom:6px}
- main{padding:0}
-}
+  :root{
+    --bg:#0b0b0c; --card:#151518; --card2:#1c1c20; --line:#2a2a30;
+    --text:#f2f2f2; --muted:#9a9aa3; --accent:#2fb36d; --accent2:#e0b84a; --blue:#5b8def;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;min-width:0}
+  html{scroll-behavior:smooth;scroll-padding-top:70px}
+  body{font-family:'Tajawal',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:clip}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;cursor:pointer}
+  .wrap{max-width:960px;margin:0 auto;padding:0 18px}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+  nav{position:sticky;top:0;z-index:10;background:rgba(11,11,12,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;gap:14px;height:58px}
+  .logo{font-weight:800;font-size:1.1rem;white-space:nowrap}
+  .logo span{color:var(--accent)}
+  .links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-inline-start:auto}
+  .links::-webkit-scrollbar{display:none}
+  .links a{padding:6px 12px;border-radius:999px;font-size:.92rem;color:var(--muted);white-space:nowrap}
+  .links a:hover{background:var(--card2);color:var(--text)}
+
+  section{padding:46px 0;border-bottom:1px solid var(--line)}
+  h2{font-size:1.5rem;font-weight:800;margin-bottom:18px;display:flex;align-items:center;gap:10px}
+  h2::before{content:"";width:6px;height:24px;background:var(--accent);border-radius:3px}
+  .note{color:var(--muted);font-size:.82rem;margin-top:14px}
+  .box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+
+  /* hero */
+  .hero{padding:44px 0 40px;text-align:center}
+  .today{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;padding:6px 16px;border:1px solid var(--line);border-radius:999px;color:var(--muted);font-size:.88rem;margin-bottom:14px}
+  .today b{color:var(--text);font-weight:700}
+  .hero h1{font-size:clamp(2rem,7vw,3.2rem);font-weight:800;line-height:1.25}
+  .hero h1 span{color:var(--accent)}
+  .hero p.sub{color:var(--muted);margin-top:8px}
+  .next{margin:26px auto 0;max-width:620px;background:linear-gradient(160deg,#17251d,var(--card));border:1px solid #24432f;border-radius:20px;padding:22px}
+  .next .lbl{color:var(--muted);font-size:.9rem}
+  .next .name{font-size:1.35rem;font-weight:800;margin:4px 0 14px}
+  .timer{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+  .timer div{background:rgba(0,0,0,.35);border-radius:12px;padding:10px 4px}
+  .timer b{display:block;font-size:clamp(1.5rem,6vw,2.2rem);font-weight:800;font-variant-numeric:tabular-nums}
+  .timer small{color:var(--muted);font-size:.8rem}
+  .next .date{margin-top:12px;color:var(--muted);font-size:.88rem}
+
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:620px;margin:12px auto 0}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 6px}
+  .stat b{display:block;font-size:1.5rem;font-weight:800}
+  .stat small{color:var(--muted);font-size:.8rem}
+  .prog{max-width:620px;margin:12px auto 0;text-align:start}
+  .prog .row{display:flex;justify-content:space-between;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+  .bar{height:10px;background:var(--card2);border-radius:99px;overflow:hidden}
+  .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),#7fd9a6);border-radius:99px;transition:width 1s}
+
+  /* now period */
+  .bell{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:12px}
+  @media(max-width:700px){.bell{grid-template-columns:1fr}}
+  .nowp{background:linear-gradient(160deg,#1b2233,var(--card));border-color:#2b3a5c;text-align:center;display:flex;flex-direction:column;justify-content:center}
+  .nowp .lbl{color:var(--muted);font-size:.9rem}
+  .nowp .p{font-size:1.8rem;font-weight:800;color:var(--blue);margin:4px 0}
+  .nowp .r{color:var(--muted);font-size:.9rem}
+  .nowp .bar{margin-top:14px}
+  .nowp .bar i{background:var(--blue)}
+  .season{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+  .sbadge{background:#1b2233;border:1px solid #2b3a5c;color:#cfe0ff;padding:6px 14px;border-radius:999px;font-weight:700;font-size:.9rem}
+  .stabs{display:flex;gap:6px}
+  .stabs button{background:var(--card);border:1px solid var(--line);color:var(--muted);padding:8px 14px;border-radius:10px;min-height:44px}
+  .stabs button.on{color:var(--text);border-color:var(--blue)}
+  .plist{display:grid;gap:6px}
+  .plist div{display:flex;justify-content:space-between;padding:8px 12px;border-radius:10px;background:var(--card2);font-size:.92rem}
+  .plist div span:last-child{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+  .plist div.cur{background:var(--blue);color:#fff}
+  .plist div.cur span:last-child{color:#fff}
+  .plist div.br{background:transparent;border:1px dashed var(--line)}
+
+  /* principal + wisdom */
+  .two{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:12px}
+  @media(max-width:700px){.two{grid-template-columns:1fr}}
+  .word p{color:#d6d6da}
+  .sig{margin-top:12px;font-weight:700;color:var(--accent2)}
+  .wis .lbl{color:var(--accent2);font-weight:700;font-size:.9rem}
+  .wis p{font-size:1.1rem;font-weight:700;margin-top:8px}
+
+  /* events */
+  .filters,.tabs{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap}
+  .filters button{background:var(--card);color:var(--muted);border:1px solid var(--line);padding:6px 14px;border-radius:999px;font-size:.88rem}
+  .filters button.on{background:var(--accent);color:#06120b;border-color:var(--accent);font-weight:700}
+  .events{display:grid;gap:10px}
+  .ev{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+  .ev .ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.3rem;flex-shrink:0}
+  .ev.holiday .ico{background:#14301f}.ev.exam .ico{background:#3a2a12}.ev.study .ico{background:#1c2436}
+  .ev .info{flex:1}
+  .ev .t{font-weight:700}
+  .ev .d{color:var(--muted);font-size:.85rem}
+  .ev .left{text-align:center;min-width:72px}
+  .ev .left b{display:block;font-size:1.4rem;font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums}
+  .ev .left small{color:var(--muted);font-size:.75rem}
+  .ev.holiday .left b{color:var(--accent)}.ev.exam .left b{color:var(--accent2)}
+  .ev.done{opacity:.45}.ev.done .left b{font-size:.95rem;color:var(--muted)}
+  .ev.now{border-color:var(--accent)}
+  .tag{display:inline-block;font-size:.7rem;padding:1px 8px;border-radius:999px;background:var(--card2);color:var(--muted);margin-inline-start:6px;vertical-align:middle}
+  .viewsw{display:flex;gap:6px;margin-inline-start:auto}
+  .viewsw button{background:var(--card);border:1px solid var(--line);color:var(--muted);padding:6px 12px;border-radius:10px;font-size:.85rem}
+  .viewsw button.on{color:var(--text);border-color:var(--accent)}
+
+  /* calendar */
+  .cal-h{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+  .cal-h b{font-size:1.1rem}
+  .cal-h button{background:var(--card2);border:1px solid var(--line);color:var(--text);width:44px;height:44px;border-radius:12px;font-size:1.1rem}
+  .cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center}
+  .cal .dn{color:var(--muted);font-size:.78rem;padding:4px 0}
+  .cal .c{aspect-ratio:1;border-radius:10px;display:grid;place-items:center;font-size:.92rem;background:var(--card2);position:relative}
+  .cal .c.we{color:#5c5c64;background:transparent}
+  .cal .c.h{background:#1d5a37;color:#fff}
+  .cal .c.x{background:#6b4f12;color:#fff}
+  .cal .c.s{background:#26365c;color:#fff}
+  .cal .c.td{outline:2px solid var(--text);outline-offset:-2px;font-weight:800}
+  .legend{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px;font-size:.82rem;color:var(--muted)}
+  .legend i{display:inline-block;width:12px;height:12px;border-radius:4px;vertical-align:middle;margin-inline-end:5px}
+  .calinfo{margin-top:12px;font-size:.88rem;color:var(--muted);min-height:1.5em}
+
+  /* news */
+  .news{display:grid;gap:10px}
+  .news article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+  .news .date{color:var(--accent);font-size:.82rem;font-weight:700}
+  .news h3{font-size:1.05rem;margin:2px 0 4px}
+  .news p{color:var(--muted);font-size:.92rem}
+
+  /* tables */
+  .tabs button{flex:1;background:var(--card);color:var(--muted);border:1px solid var(--line);padding:10px;border-radius:12px;font-weight:700}
+  .tabs button.on{border-color:var(--accent);color:var(--text)}
+  .tbl{overflow-x:auto;border:1px solid var(--line);border-radius:14px}
+  table{width:100%;border-collapse:collapse;min-width:560px;font-size:.9rem}
+  th,td{padding:10px;text-align:center;border-bottom:1px solid var(--line)}
+  th{background:var(--card2);font-weight:700}
+  td{background:var(--card);color:#d6d6da}
+  td:first-child{font-weight:700;color:var(--text)}
+  tr:last-child td{border-bottom:none}
+
+  /* grids */
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+  .act{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+  .act .e{font-size:1.6rem}
+  .act h3{font-size:1.05rem;margin:6px 0 2px}
+  .act p{color:var(--muted);font-size:.9rem}
+  .honor .act{text-align:center}
+  .honor .medal{width:56px;height:56px;border-radius:50%;margin:0 auto 8px;display:grid;place-items:center;font-weight:800;font-size:1.3rem;color:#111}
+  .honor .act:nth-child(1) .medal{background:#e0b84a}
+  .honor .act:nth-child(2) .medal{background:#c9ccd3}
+  .honor .act:nth-child(3) .medal{background:#c98a52}
+
+  /* tips + faq */
+  .tips{display:grid;gap:8px;counter-reset:t}
+  .tips li{list-style:none;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;gap:12px;align-items:flex-start}
+  .tips li::before{counter-increment:t;content:counter(t);background:var(--accent2);color:#111;font-weight:800;min-width:28px;height:28px;border-radius:8px;display:grid;place-items:center}
+  details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0 16px;margin-bottom:8px}
+  summary{padding:14px 0;font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between}
+  summary::after{content:"+";color:var(--accent);font-size:1.2rem}
+  details[open] summary::after{content:"−"}
+  details p{color:var(--muted);padding-bottom:14px;font-size:.93rem}
+
+  /* contact */
+  .contact{display:grid;gap:10px}
+  .contact div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;gap:12px;align-items:center}
+  .contact span{color:var(--muted);font-size:.85rem;display:block}
+  .share{margin-top:12px;background:var(--accent);color:#06120b;border:0;padding:12px 20px;border-radius:12px;font-weight:800;min-height:44px}
+
+  footer{text-align:center;padding:30px 0 40px;color:var(--muted);font-size:.88rem}
+  footer b{color:var(--text)}
+  .top{position:fixed;bottom:18px;left:18px;width:44px;height:44px;border-radius:12px;background:var(--card2);border:1px solid var(--line);color:var(--text);display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .3s}
+  .top.show{opacity:1;pointer-events:auto}
 </style>
 </head>
 <body>
-<header class="no-print-h">
-<h1>إذاعة ثانوية الشقيقة</h1>
-<p>مدير المدرسة: <b>الأستاذ عيد حرمل</b></p>
+
+<nav>
+  <div class="wrap">
+    <a href="#home" class="logo">ثانوية <span>الشقيقة</span></a>
+    <div class="links">
+      <a href="#bell">الحصة الآن</a>
+      <a href="#dates">المواعيد</a>
+      <a href="#news">الأخبار</a>
+      <a href="#radio">الإذاعة</a>
+      <a href="#activities">الأنشطة</a>
+      <a href="#tips">نصائح</a>
+      <a href="#faq">أسئلة</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="wrap">    <div class="today"><span>اليوم: <b id="tDay">—</b></span><span id="tHijri">—</span><span id="tGreg">—</span></div>
+    <h1>مدرسة <span>ثانوية الشقيقة</span></h1>
+    <p class="sub">نحو جيل واعٍ… يتعلّم ويُبدع</p>
+
+    <div class="next">
+      <div class="lbl">الموعد القادم</div>
+      <div class="name" id="nextName">—</div>
+      <div class="timer">
+        <div><b id="cd-d">٠</b><small>يوم</small></div>
+        <div><b id="cd-h">٠</b><small>ساعة</small></div>
+        <div><b id="cd-m">٠</b><small>دقيقة</small></div>
+        <div><b id="cd-s">٠</b><small>ثانية</small></div>
+      </div>
+      <div class="date" id="nextDate"></div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b id="sStudy">—</b><small>يوم دراسة باقي</small></div>
+      <div class="stat"><b id="sHol">—</b><small>إجازة قادمة</small></div>
+      <div class="stat"><b id="sWeek">—</b><small>الأسبوع الدراسي</small></div>
+    </div>
+    <div class="prog">
+      <div class="row"><span>تقدّم العام الدراسي</span><span id="pPct">—</span></div>
+      <div class="bar"><i id="pBar" style="width:0"></i></div>
+    </div>
+  </div>
 </header>
-<main id="app"></main>
-<footer>عمل الطالب: <b>سعد بجاد</b> · ثانوية الشقيقة</footer>
+
+<section id="bell">
+  <div class="wrap">
+    <h2>الحصة الآن</h2>
+    <div class="season">
+      <span class="sbadge" id="sBadge">—</span>
+      <div class="stabs">
+        <button data-s="winter">❄️ الشتوي</button>
+        <button data-s="summer">☀️ الصيفي</button>
+      </div>
+    </div>
+    <div class="bell">
+      <div class="box nowp">
+        <div class="lbl" id="nowLbl">الآن</div>
+        <div class="p" id="nowP">—</div>
+        <div class="r" id="nowR"></div>
+        <div class="bar"><i id="nowBar" style="width:0"></i></div>
+      </div>
+      <div class="plist" id="plist"></div>
+    </div>
+    <p class="note" id="sNote"></p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="two">
+      <div class="box word">
+        <h2>كلمة المدير</h2>
+        <p>أبنائي الطلاب، أولياء الأمور الكرام… السلام عليكم ورحمة الله وبركاته.<br>
+        يسعدنا أن نرحّب بكم في موقع مدرستنا، ليكون نافذة تجمعكم بكل جديد من أخبار ومواعيد وأنشطة. نسأل الله أن يكون عامًا دراسيًا مليئًا بالنجاح والتميّز.</p>
+        <div class="sig">مدير المدرسة / عيد حرمل</div>
+      </div>
+      <div class="box wis">
+        <div class="lbl">✦ حكمة اليوم</div>
+        <p id="wis">—</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="dates">
+  <div class="wrap">
+    <h2>المواعيد والإجازات</h2>
+    <div class="filters">
+      <button class="on" data-f="all">الكل</button>
+      <button data-f="holiday">🌴 الإجازات</button>
+      <button data-f="exam">📝 الاختبارات</button>
+      <button data-f="study">🏫 الدراسة</button>
+      <div class="viewsw">
+        <button class="on" data-v="list">قائمة</button>
+        <button data-v="cal">تقويم</button>
+      </div>
+    </div>
+    <div class="events" id="events"></div>
+    <div id="calView" hidden>
+      <div class="box">
+        <div class="cal-h">
+          <button id="calPrev" aria-label="الشهر السابق">›</button>
+          <b id="calTitle">—</b>
+          <button id="calNext" aria-label="الشهر التالي">‹</button>
+        </div>
+        <div class="cal" id="cal"></div>
+        <div class="legend">
+          <span><i style="background:#1d5a37"></i>إجازة</span>
+          <span><i style="background:#6b4f12"></i>اختبارات</span>
+          <span><i style="background:#26365c"></i>دراسة</span>
+          <span><i style="outline:2px solid #fff;outline-offset:-2px"></i>اليوم</span>
+        </div>
+        <div class="calinfo" id="calInfo">اضغط على يوم ملوّن لمعرفة المناسبة</div>
+      </div>
+    </div>
+    <p class="note">* حسب التقويم الدراسي لوزارة التعليم ١٤٤٨هـ. «متوقع» يعني قد يتغير حتى الإعلان الرسمي، وقد تختلف بعض المواعيد في مكة والمدينة وجدة والطائف.</p>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <h2>الأخبار والإعلانات</h2>
+    <div class="news">
+      <article><div class="date">الأحد ٦ ديسمبر ٢٠٢٦</div><h3>انطلاق اختبارات الفترة الثانية</h3><p>تبدأ اختبارات الفترة الثانية للفصل الدراسي الأول، نتمنى لجميع الطلاب التوفيق.</p></article>
+      <article><div class="date">الأحد ٣ يناير ٢٠٢٧</div><h3>الاختبارات النهائية للفصل الدراسي الأول</h3><p>سيُعلن جدول الاختبارات النهائية قبل موعدها بوقت كافٍ، نتمنى لكم التوفيق.</p></article>
+      <article><div class="date">إعلان</div><h3>الإذاعة المدرسية</h3><p>نرحب بمشاركات الطلاب في الإذاعة الصباحية، للتسجيل راجع رائد النشاط.</p></article>
+    </div>
+  </div>
+</section>
+
+
+
+<section id="radio">
+  <style>
+    .rsearch{width:100%;font:inherit;font-size:16px;background:var(--card);border:1px solid var(--line);color:var(--text);border-radius:12px;padding:12px 14px;margin-bottom:14px}
+    .rsearch:focus{outline:2px solid var(--accent);outline-offset:1px}
+    .cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+    .cat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;text-align:start;color:var(--text);min-height:44px}
+    .cat .e{font-size:1.5rem}
+    .cat b{display:block;margin-top:4px}
+    .cat small{color:var(--muted)}
+    .cat.on{border-color:var(--accent);background:#14261b}
+    .rlist{display:grid;gap:8px;margin-top:14px}
+    .ritem{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;color:var(--text);text-align:start;width:100%;min-height:44px}
+    .ritem .n{background:var(--card2);color:var(--accent);font-weight:800;min-width:32px;height:32px;border-radius:9px;display:grid;place-items:center;font-size:.9rem}
+    .ritem .tt{flex:1;font-weight:700}
+    .ritem small{color:var(--muted);font-weight:400;display:block;font-size:.8rem}
+    .ritem .go{color:var(--muted)}
+    .rhead{display:flex;align-items:center;justify-content:space-between;margin-top:18px}
+    .rhead b{font-size:1.1rem}
+    .rhead button{background:none;border:0;color:var(--accent);min-height:44px}
+    /* reader */
+    .reader{position:fixed;inset:0;z-index:50;background:var(--bg);display:flex;flex-direction:column}
+    .reader[hidden]{display:none}
+    .rbar{display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid var(--line);background:var(--card)}
+    .rbar .x{background:var(--card2);border:1px solid var(--line);color:var(--text);width:44px;height:44px;border-radius:12px;font-size:1.1rem}
+    .rbar .ttl{flex:1;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .rbody{flex:1;overflow-y:auto;padding:20px 18px 30px}
+    .rdoc{max-width:720px;margin:0 auto}
+    .rdoc .cap{color:var(--accent);font-size:.85rem;font-weight:700}
+    .rdoc h3{font-size:clamp(1.5rem,5vw,2rem);font-weight:800;line-height:1.3;margin:2px 0 18px}
+    .para{border-inline-start:3px solid var(--line);padding:2px 14px 2px 0;margin-bottom:18px}
+    .para h4{font-size:.92rem;color:var(--accent2);margin-bottom:4px}
+    .para p{font-size:1.06rem;color:#e4e4e8}
+    .para .src{color:var(--muted);font-size:.85rem}
+    .para.quran p{font-size:1.2rem;line-height:2}
+    .para ul{padding-inline-start:20px}
+    .para li{margin-bottom:6px;color:#e4e4e8}
+    .rfoot{display:flex;gap:8px;padding:10px 14px;border-top:1px solid var(--line);background:var(--card);flex-wrap:wrap}
+    .rfoot button{flex:1;min-width:0;font-size:.9rem;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card2);color:var(--text);font-weight:700}
+    .rfoot .pri{background:var(--accent);color:#06120b;border-color:var(--accent)}
+    body.reading{overflow:hidden}
+    @media print{
+      body.reading>*:not(.reader){display:none!important}
+      .reader{position:static;background:#fff;color:#000}
+      .rbar,.rfoot{display:none!important}
+      .rbody{overflow:visible;padding:0}
+      .para p,.para li{color:#000}.para h4{color:#000}.rdoc .cap{color:#000}
+    }
+  </style>
+  <div class="wrap">
+    <h2>الإذاعة المدرسية</h2>
+    <p style="color:var(--muted);margin:-8px 0 14px">١٠٠ إذاعة جاهزة بفقراتها كاملة، في ١٠ أقسام.</p>
+    <input class="rsearch" id="rsearch" type="search" placeholder="ابحث عن إذاعة… مثل: الصدق، الماء، اليوم الوطني">
+    <div class="cats" id="cats"></div>
+    <div id="rwrap"></div>
+  </div>
+  <div class="reader" id="reader" hidden role="dialog" aria-modal="true">
+    <div class="rbar">
+      <button class="x" id="rClose" aria-label="إغلاق">✕</button>
+      <div class="ttl" id="rTtl"></div>
+    </div>
+    <div class="rbody" id="rBody"><div class="rdoc" id="rDoc"></div></div>
+    <div class="rfoot">
+      <button id="rPrev">→ السابقة</button>
+      <button class="pri" id="rCopy">نسخ الإذاعة</button>
+      <button id="rPrint">طباعة</button>
+      <button id="rNext">التالية ←</button>
+    </div>
+  </div>
+</section>
+
+<section id="activities">
+  <div class="wrap">
+    <h2>الأنشطة</h2>
+    <div class="grid">
+      <a class="act" href="#radio"><div class="e">🎙️</div><h3>الإذاعة المدرسية</h3><p>١٠٠ إذاعة جاهزة بفقراتها ←</p></a>
+      <div class="act"><div class="e">🏆</div><h3>المسابقات</h3><p>مسابقات ثقافية وعلمية على مدار العام.</p></div>
+      <div class="act"><div class="e">⚽</div><h3>النشاط الرياضي</h3><p>دوري المدرسة والأنشطة الرياضية.</p></div>
+      <div class="act"><div class="e">🇸🇦</div><h3>المناسبات الوطنية</h3><p>فعاليات اليوم الوطني ويوم التأسيس.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="tips">
+  <div class="wrap">    <h2>نصائح للاختبارات</h2>
+    <ol class="tips">
+      <li>ابدأ المراجعة قبل الاختبارات بأسبوعين على الأقل، ووزّع المواد على الأيام.</li>
+      <li>ذاكر على فترات قصيرة (٤٥ دقيقة) وبينها راحة ١٠ دقايق.</li>
+      <li>حلّ نماذج اختبارات سابقة، تعرف نوع الأسئلة وتقيس وقتك.</li>
+      <li>نَم بدري ليلة الاختبار، السهر يضعف التركيز.</li>
+      <li>افطر زين وتعال بدري، وجهّز أدواتك من الليل.</li>
+      <li>اقرأ السؤال كامل قبل الإجابة، وابدأ بالأسهل.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2>أسئلة شائعة</h2>
+    <details><summary>متى يبدأ الدوام؟</summary><p>يبدأ الطابور الصباحي حسب توقيت المدرسة المعتمد (الشتوي أو الصيفي)، ويُعلن أي تغيير في قسم الأخبار.</p></details>
+    <details><summary>كيف أعرف درجاتي؟</summary><p>عبر نظام «نور» أو تطبيق «توكلنا» بعد اعتماد النتائج.</p></details>
+    <details><summary>وش أسوي إذا غبت يوم اختبار؟</summary><p>راجع وكيل شؤون الطلاب بعذر رسمي في أقرب وقت لمعرفة الإجراء.</p></details>
+    <details><summary>كيف أشارك في الإذاعة أو الأنشطة؟</summary><p>سجّل اسمك عند رائد النشاط، والمشاركة مفتوحة لكل الطلاب.</p></details>
+  </div>
+</section>
+
+
+<footer>
+  مدرسة ثانوية الشقيقة · مدير المدرسة: <b>عيد حرمل</b><br>
+  إعداد الطالب: <b>سعد بجاد</b><br>
+  <button class="share" id="share">🔗 انسخ رابط الموقع</button>
+</footer>
+<button class="top" id="top" aria-label="للأعلى">↑</button>
 <script>
-var S=[
-{n:"الأخلاق والقيم",i:"🌟",d:[
-"الصدق|التوبة ١١٩|«عليكم بالصدق فإن الصدق يهدي إلى البر» متفق عليه|الصدق يرفع صاحبه عند الناس وعند الله، والكذب يهدم الثقة في لحظة.",
-"الأمانة|النساء ٥٨|«أد الأمانة إلى من ائتمنك» رواه أبو داود والترمذي|الأمانة تبدأ من أبسط الأشياء: كتاب مستعار، وسر محفوظ، ووعد مكتوب.",
-"الإحسان|النحل ٩٠|«الإحسان أن تعبد الله كأنك تراه» رواه مسلم|أحسن في عملك ودراستك وكلامك، حتى لو لم يرك أحد.",
-"التواضع|الفرقان ٦٣|«وما تواضع أحد لله إلا رفعه الله» رواه مسلم|التواضع لا ينقص قدرك، بل يرفع ذكرك بين الناس.",
-"كظم الغيظ|آل عمران ١٣٣-١٣٤|«ليس الشديد بالصرعة، إنما الشديد الذي يملك نفسه عند الغضب» متفق عليه|القوة الحقيقية أن تهدأ حين يستفزك الآخرون.",
-"حسن الخلق|القلم ٤|«إنما بعثت لأتمم صالح الأخلاق» رواه أحمد|الخلق الحسن رسالة يقرؤها الجميع في تعاملك قبل كلامك.",
-"الوفاء بالعهد|الإسراء ٣٤|«آية المنافق ثلاث: إذا حدث كذب، وإذا وعد أخلف، وإذا اؤتمن خان» متفق عليه|من وعد فليفِ، فالكلمة التزام لا مجرد صوت.",
-"الرحمة والتسامح|الشورى ٤٠|«الراحمون يرحمهم الرحمن» رواه أبو داود والترمذي|سامح زميلك اليوم، فقلب خالٍ من الحقد أخف وأهدأ.",
-"الكلمة الطيبة|إبراهيم ٢٤-٢٥|«من كان يؤمن بالله واليوم الآخر فليقل خيرا أو ليصمت» متفق عليه|كلمة طيبة قد تغير يوم إنسان كامل، وكلمة جارحة قد تبقى سنين.",
-"الحياء|الأعراف ٢٦|«الحياء لا يأتي إلا بخير» متفق عليه|الحياء زينة الطالب، يحميه من القبيح ويقوده إلى الجميل."]},
-{n:"الوطن والهوية",i:"🇸🇦",d:[
-"حب الوطن|إبراهيم ٣٥|«اللهم حبب إلينا المدينة كحبنا مكة أو أشد» متفق عليه|حب الوطن أن تحفظ مرافقه وتتقن عملك وتدافع عن سمعته.",
-"اليوم الوطني|آل عمران ١٠٣|«وأن تعتصموا بحبل الله جميعا ولا تفرقوا» رواه مسلم|في اليوم الوطني نتذكر توحيد المملكة على يد الملك عبدالعزيز عام ١٩٣٢م، وما بُني بعده من أمن ونماء.",
-"رؤية المملكة ٢٠٣٠|الرعد ١١|«إن الله يحب إذا عمل أحدكم عملا أن يتقنه» رواه البيهقي|الرؤية وطن طموح يصنعه شبابه، وأنت يا طالب جزء من هذا الطموح.",
-"يوم التأسيس|البقرة ١٢٦|«الجماعة رحمة والفرقة عذاب» رواه أحمد|يوم التأسيس يذكرنا بقيام الدولة السعودية الأولى عام ١٧٢٧م على يد الإمام محمد بن سعود.",
-"كلمة التوحيد|محمد ١٩|«أفضل الذكر لا إله إلا الله» رواه الترمذي|علم المملكة يحمل كلمة التوحيد، ولذلك لا ينكس أبدا.",
-"خدمة الحرمين الشريفين|آل عمران ٩٦-٩٧|«صلاة في مسجدي هذا خير من ألف صلاة فيما سواه إلا المسجد الحرام» متفق عليه|شرف المملكة في خدمة ضيوف الرحمن وعمارة الحرمين.",
-"رجال الأمن|قريش ٣-٤|«عينان لا تمسهما النار: عين بكت من خشية الله، وعين باتت تحرس في سبيل الله» رواه الترمذي|أمننا نعمة يسهر عليها رجال لا ننساهم بالدعاء والاحترام.",
-"السمع والطاعة|النساء ٥٩|«من أطاعني فقد أطاع الله، ومن أطاع أميري فقد أطاعني» متفق عليه|طاعة ولي الأمر في المعروف وحدة للصف وحفظ للبلاد.",
-"الانتماء والمواطنة|هود ٦١|«أحب الأعمال إلى الله أدومها وإن قل» متفق عليه|المواطن الصالح يعمل بإخلاص ويداوم على الخير.",
-"شكر النعم|إبراهيم ٧|«من لا يشكر الناس لا يشكر الله» رواه أبو داود والترمذي|شكر النعمة بالاستفادة منها: أمن ومدارس وصحة ومجانية تعليم."]},
-{n:"العلم والتعلم",i:"📚",d:[
-"فضل العلم|المجادلة ١١|«من سلك طريقا يلتمس فيه علما سهل الله له به طريقا إلى الجنة» رواه مسلم|العلم نور، وكل ساعة مذاكرة تقربك من حلمك.",
-"اقرأ|العلق ١-٥|«طلب العلم فريضة على كل مسلم» رواه ابن ماجه|أول كلمة نزلت في القرآن «اقرأ»، فالقراءة بداية كل نهضة.",
-"تنظيم المذاكرة|الشرح ٧-٨|«احرص على ما ينفعك واستعن بالله ولا تعجز» رواه مسلم|جدول بسيط والتزام يومي يغنيك عن سهر الليالي قبل الاختبار.",
-"الفقه في الدين|التوبة ١٢٢|«من يرد الله به خيرا يفقهه في الدين» متفق عليه|تفقه في دينك وتعلم ما ينفع دنياك وآخرتك.",
-"احترام المعلم|الكهف ٦٦|«إن الله وملائكته يصلون على معلم الناس الخير» رواه الترمذي|المعلم يبني عقولا ويضيء دروبا، فاحترامه من احترام العلم.",
-"القرآن والتعلم|طه ١١٤|«خيركم من تعلم القرآن وعلمه» رواه البخاري|اجعل لك وردا من القرآن كل يوم يبارك في وقتك وفهمك.",
-"قيمة الوقت|العصر ١-٣|«نعمتان مغبون فيهما كثير من الناس: الصحة والفراغ» رواه البخاري|الوقت كالسيف، فاستثمر فراغك في القراءة والمهارات.",
-"الاجتهاد والمثابرة|العنكبوت ٦٩|«المؤمن القوي خير وأحب إلى الله من المؤمن الضعيف» رواه مسلم|النجاح ثمرة المحاولة المتكررة، لا ثمرة الحظ.",
-"علماء المسلمين|فاطر ٢٨|«العلماء ورثة الأنبياء» رواه أبو داود والترمذي|من ابن الهيثم إلى الخوارزمي: حضارتنا بنتها العقول المجتهدة.",
-"التفكر والبحث|آل عمران ١٩٠-١٩١|«الحكمة ضالة المؤمن، فحيث وجدها فهو أحق بها» رواه الترمذي|اسأل وابحث وتأمل، فالسؤال الجيد نصف المعرفة."]},
-{n:"الصحة والرياضة",i:"🏃",d:[
-"نعمة العافية|النحل ٧٨|«من أصبح معافى في بدنه آمنا في سربه عنده قوت يومه فكأنما حيزت له الدنيا» رواه الترمذي|الصحة تاج على رؤوس الأصحاء، فلا تفرط فيها.",
-"النوم المبكر|النبأ ٩-١١|«إن لبدنك عليك حقا» رواه البخاري|النوم الكافي يرفع التركيز ويحسن المزاج والدرجات.",
-"الغذاء الصحي|الأعراف ٣١|«ما ملأ آدمي وعاء شرا من بطنه» رواه الترمذي|ابدأ يومك بفطور صحي وقلل من المشروبات الغازية والوجبات السريعة.",
-"الرياضة والقوة|الأنفال ٦٠|«ألا إن القوة الرمي» رواه مسلم|المشي والجري والسباحة تعمل لك جسدا نشيطا وعقلا صافيا.",
-"النظافة الشخصية|المدثر ٤|«الطهور شطر الإيمان» رواه مسلم|النظافة من الإيمان، وغسل اليدين يقي من كثير من الأمراض.",
-"خطر التدخين والمخدرات|الأعراف ١٥٧|«لا ضرر ولا ضرار» رواه ابن ماجه|حفظ العقل والجسد مقصد من مقاصد الشريعة، فاجتنب كل ما يضرهما.",
-"الصحة النفسية|الرعد ٢٨|«عجبا لأمر المؤمن إن أمره كله خير» رواه مسلم|ذكر الله والحديث مع من تثق به يخففان الضغوط.",
-"السلامة المرورية|النساء ٢٩|«المسلم من سلم المسلمون من لسانه ويده» رواه البخاري|التزامك بالأنظمة المرورية حماية لك ولمن حولك.",
-"شرب الماء|الأنبياء ٣٠|«كلوا واشربوا وتصدقوا والبسوا في غير إسراف ولا مخيلة» رواه النسائي وابن ماجه|الماء يشكل معظم جسمك، فاحرص على شرب ما يكفيك يوميا.",
-"الروح الرياضية|الحجرات ١٣|«وتبسمك في وجه أخيك لك صدقة» رواه الترمذي|الرياضة فوز وخسارة، والأخلاق هي الفائز الحقيقي."]},
-{n:"السيرة والصحابة",i:"🕌",d:[
-"النبي رحمة مهداة|الأنبياء ١٠٧|«إنما أنا رحمة مهداة» رواه الحاكم|رحم النبي ﷺ الصغير والكبير والحيوان، فكان قدوة للعالمين.",
-"أبو بكر الصديق|التوبة ٤٠|«لو كنت متخذا خليلا لاتخذت أبا بكر خليلا» رواه البخاري|صاحب الغار الذي صدق النبي ﷺ حين كذبه الناس.",
-"عمر بن الخطاب|الأنفال ٦٤|«لو كان بعدي نبي لكان عمر» رواه الترمذي|عمر عنوان العدل والحزم، ما سلك فجا إلا سلك الشيطان فجا غيره.",
-"عثمان بن عفان|البقرة ٢٦١|«من جهز جيش العسرة فله الجنة» رواه البخاري|ذو النورين صاحب الحياء والبذل في سبيل الله.",
-"علي بن أبي طالب|المائدة ٥٥|«لأعطين الراية غدا رجلا يحب الله ورسوله» متفق عليه|الفارس العالم الذي نشأ في بيت النبوة.",
-"خالد بن الوليد|الصف ٤|«خالد سيف من سيوف الله» رواه البخاري|قائد لم يهزم في معركة، وغيّر مجرى فتوحات كثيرة.",
-"مصعب بن عمير|الأحزاب ٢٣|«من المؤمنين رجال صدقوا ما عاهدوا الله عليه» رواه البخاري في ترجمة الصحابة|ترك النعيم من أجل الدعوة، وكان أول سفير في الإسلام.",
-"الهجرة النبوية|الأنفال ٣٠|«لا هجرة بعد الفتح ولكن جهاد ونية» متفق عليه|الهجرة درس في التخطيط والتوكل معا.",
-"غزوة بدر|آل عمران ١٢٣|«لا تزال طائفة من أمتي ظاهرين على الحق» رواه مسلم|ثلاثمائة وبضعة عشر مقاتلا غيّروا التاريخ بالإيمان.",
-"أمهات المؤمنين|الأحزاب ٦|«خيركم خيركم لأهله وأنا خيركم لأهلي» رواه الترمذي|أمهات المؤمنين نقلن العلم وكن مثالا في الصبر والفضل."]},
-{n:"المناسبات الدينية",i:"🌙",d:[
-"شهر رمضان|البقرة ١٨٣-١٨٥|«من صام رمضان إيمانا واحتسابا غفر له ما تقدم من ذنبه» متفق عليه|رمضان مدرسة للصبر وضبط النفس والقرب من القرآن.",
-"عيد الفطر|يونس ٥٨|«لكل قوم عيد وهذا عيدنا» متفق عليه|العيد فرحة وصلة رحم وتهنئة وتسامح.",
-"الحج وعيد الأضحى|الحج ٢٧|«من حج فلم يرفث ولم يفسق رجع كما ولدته أمه» متفق عليه|الحج رحلة توحيد تجمع المسلمين على لباس واحد وهدف واحد.",
-"عشر ذي الحجة|الفجر ١-٢|«ما من أيام العمل الصالح فيها أحب إلى الله من هذه الأيام» رواه البخاري|أيام فاضلة، فأكثر فيها من الذكر والصيام والصدقة.",
-"يوم عاشوراء|يونس ٩٠|«صيام يوم عاشوراء أحتسب على الله أن يكفر السنة التي قبله» رواه مسلم|يوم نجى الله فيه موسى عليه السلام، فنصومه شكرا.",
-"رأس السنة الهجرية|التوبة ٣٦|«إن الزمان قد استدار كهيئته يوم خلق الله السماوات والأرض» متفق عليه|بداية عام جديد فرصة لمراجعة النفس ورسم الأهداف.",
-"ليلة القدر|القدر ١-٥|«من قام ليلة القدر إيمانا واحتسابا غفر له ما تقدم من ذنبه» متفق عليه|ليلة خير من ألف شهر، تلتمس في العشر الأواخر.",
-"يوم الجمعة|الجمعة ٩-١٠|«خير يوم طلعت عليه الشمس يوم الجمعة» رواه مسلم|يوم عيد الأسبوع: غسل وتبكير وسنة الكهف ودعاء.",
-"اللغة العربية|يوسف ٢|«أنا أعربكم، أنا من قريش، واسترضعت في بني سعد» رواه الطبراني|لغة القرآن هويتنا، فاعتز بها وأتقنها.",
-"نهاية الفصل الدراسي|الزمر ٩|«إنما الأعمال بالنيات» متفق عليه|مع نهاية الفصل نراجع جهدنا ونشكر معلمينا ونستعد لانطلاقة جديدة."]},
-{n:"الأسرة والمجتمع",i:"🏡",d:[
-"بر الوالدين|الإسراء ٢٣-٢٤|«رضا الرب في رضا الوالدين» رواه الترمذي|ابتسامة لوالديك وكلمة شكر تساوي الكثير.",
-"فضل الأم|لقمان ١٤|«أمك ثم أمك ثم أمك ثم أبوك» متفق عليه|حملتك وسهرت عليك، فبرها عمر كامل من الوفاء.",
-"دور الأب|الأحقاف ١٥|«كلكم راع وكلكم مسؤول عن رعيته» متفق عليه|الأب يكد ويتعب لأجلنا، فنحفظ له قدره.",
-"صلة الرحم|محمد ٢٢-٢٣|«من أحب أن يبسط له في رزقه فليصل رحمه» متفق عليه|اتصال بسيط بقريبك يزرع محبة ويبارك العمر.",
-"الأخوة|الحجرات ١٠|«المؤمن للمؤمن كالبنيان يشد بعضه بعضا» متفق عليه|الأخوة سند ودعم، فتعاونوا ولا تتشاجروا.",
-"حق الجار|النساء ٣٦|«ما زال جبريل يوصيني بالجار حتى ظننت أنه سيورثه» متفق عليه|ابدأ بالسلام وساعد جارك واحفظ حرمة بيته.",
-"الصديق الصالح|الفرقان ٢٧-٢٩|«المرء على دين خليله فلينظر أحدكم من يخالل» رواه أبو داود|اختر صديقك بعناية فهو مرآة لك.",
-"توقير كبار السن|لقمان ١٥|«ليس منا من لم يرحم صغيرنا ويوقر كبيرنا» رواه الترمذي|اجلس مع جدك، واستمع لحكايات الأولين فهي مدرسة.",
-"الأسرة السعيدة|الروم ٢١|«خيركم خيركم لأهله» رواه الترمذي|السعادة تُصنع بالحوار والمودة والمشاركة في البيت.",
-"الدعاء للوالدين|إبراهيم ٤١|«إذا مات ابن آدم انقطع عمله إلا من ثلاث: صدقة جارية، أو علم ينتفع به، أو ولد صالح يدعو له» رواه مسلم|كن الولد الصالح الذي يدعو لأبويه في حياتهما وبعد مماتهما."]},
-{n:"التقنية والعالم الرقمي",i:"💻",d:[
-"الأمن السيبراني|الأنفال ٢٧|«المجالس بالأمانة» رواه أبو داود|لا تشارك كلمات المرور، وفعّل التحقق الثنائي لحساباتك.",
-"الشائعات|الحجرات ٦|«كفى بالمرء كذبا أن يحدث بكل ما سمع» رواه مسلم|تثبّت قبل أن تنشر، فرسالة واحدة قد تضر الكثيرين.",
-"مواقع التواصل|ق ١٨|«من حسن إسلام المرء تركه ما لا يعنيه» رواه الترمذي|كل ما تكتبه محسوب عليك، فاكتب خيرا.",
-"التنمر الإلكتروني|الحجرات ١١|«لا يؤمن أحدكم حتى يحب لأخيه ما يحب لنفسه» متفق عليه|السخرية خلف الشاشة جرح حقيقي، وبلّغ إن رأيته.",
-"الذكاء الاصطناعي|العلق ٥|«الحكمة ضالة المؤمن» رواه الترمذي|استخدمه أداة للتعلم والابتكار، لا بديلا عن تفكيرك وجهدك.",
-"إدمان الجوال والألعاب|المؤمنون ٣|«لا تزول قدما عبد يوم القيامة حتى يسأل عن عمره فيما أفناه» رواه الترمذي|حدد وقتا للشاشة، وللعب والأسرة والدراسة نصيب.",
-"حماية الخصوصية|النور ٢٧|«إن دماءكم وأموالكم وأعراضكم عليكم حرام» متفق عليه|لا تنشر صور غيرك أو معلوماته دون إذنه.",
-"الأمانة العلمية|المطففين ١-٣|«الدين النصيحة» رواه مسلم|اكتب بحثك بنفسك وانسب المعلومة لصاحبها، والغش لا يبني مستقبلا.",
-"الابتكار والبرمجة|الرحمن ٣٣|«إن الله يحب معالي الأمور ويكره سفسافها» رواه الطبراني|ابدأ بمشروع صغير وتعلم البرمجة فالمستقبل لمن يصنعه.",
-"الاستخدام الواعي للإنترنت|الإسراء ٣٦|«دع ما يريبك إلى ما لا يريبك» رواه الترمذي|إن شككت في رابط أو محتوى فاسأل من تثق به."]},
-{n:"البيئة والتطوع",i:"🌱",d:[
-"نظافة البيئة|الروم ٤١|«إماطة الأذى عن الطريق صدقة» متفق عليه|ارمِ النفايات في مكانها، فنظافة الحي من نظافة أهله.",
-"ترشيد المياه|الأنبياء ٣٠|«إن الله جميل يحب الجمال» رواه مسلم|المملكة من أقل البلدان مياها، فكل قطرة محسوبة.",
-"التشجير|الأنعام ٩٩|«ما من مسلم يغرس غرسا إلا كان ما أكل منه له صدقة» متفق عليه|مبادرة السعودية الخضراء تدعونا لنزرع ونحافظ على الشجر.",
-"العمل التطوعي|المائدة ٢|«أحب الناس إلى الله أنفعهم للناس» رواه الطبراني|ساعات التطوع تبني الشخصية وتفيد المجتمع.",
-"الصدقة|البقرة ٢٦١|«اتقوا النار ولو بشق تمرة» متفق عليه|الصدقة القليلة الدائمة خير من كثيرة منقطعة.",
-"الرفق بالحيوان|الأنعام ٣٨|«في كل كبد رطبة أجر» متفق عليه|سقيت كلبا فغفر الله لصاحبها، فكيف بالإحسان لكل مخلوق؟",
-"إكرام الضيف|الذاريات ٢٤-٢٧|«من كان يؤمن بالله واليوم الآخر فليكرم ضيفه» متفق عليه|الكرم عادة عربية أصيلة، وأجمل الضيافة بشاشة الوجه.",
-"التكافل الاجتماعي|الحشر ٩|«مثل المؤمنين في توادهم وتراحمهم كمثل الجسد الواحد» متفق عليه|أن تساعد زميلا محتاجا بصمت من أعظم الأخلاق.",
-"احترام الأنظمة|المائدة ١|«المسلمون على شروطهم» رواه أبو داود|الالتزام بالأنظمة يحفظ الحقوق ويحقق العدل للجميع.",
-"محاربة الإسراف|الإسراء ٢٦-٢٧|«كلوا واشربوا وتصدقوا والبسوا في غير إسراف ولا مخيلة» رواه أحمد|ما تبقى من طعامك قد يكون وجبة لمحتاج، فلا ترمِه."]},
-{n:"الطموح والنجاح",i:"🚀",d:[
-"علو الهمة|آل عمران ١٣٩|«إن الله يحب معالي الأمور ويكره سفسافها» رواه الطبراني|من علت همته لم يرضَ بالمراكز الأخيرة.",
-"التفاؤل|يوسف ٨٧|«ويعجبني الفأل الصالح، الكلمة الحسنة» متفق عليه|قل خيرا تجده، ولا تجعل الفشل ينهي حلمك.",
-"الصبر|الزمر ١٠|«ما أعطي أحد عطاء خيرا وأوسع من الصبر» متفق عليه|الصبر على الدراسة اليوم يثمر نجاحا غدا.",
-"التوكل والأخذ بالأسباب|آل عمران ١٥٩|«اعقلها وتوكل» رواه الترمذي|خذ بأسباب النجاح ثم فوّض أمرك إلى الله.",
-"إدارة الوقت|الفرقان ٦٢|«اغتنم خمسا قبل خمس: شبابك قبل هرمك، وصحتك قبل سقمك، وغناك قبل فقرك، وفراغك قبل شغلك، وحياتك قبل موتك» رواه الحاكم|كل ساعة تقضيها في الجد أمانة في عنقك.",
-"القدوة والقيادة|الأحزاب ٢١|«كلكم راع وكلكم مسؤول عن رعيته» متفق عليه|القائد أول من يطبق ما يطلبه من غيره.",
-"إصلاح النية والقلب|الأنفال ٤٦|«إن الله لا ينظر إلى صوركم وأموالكم ولكن ينظر إلى قلوبكم وأعمالكم» رواه مسلم|الثقة بالنفس تبدأ من إخلاص النية وصدق السعي.",
-"الإتقان|الملك ٢|«إن الله كتب الإحسان على كل شيء» رواه مسلم|الإتقان في الصغير يصنع الكبير.",
-"اختيار التخصص والمهنة|القصص ٢٦|«ما أكل أحد طعاما قط خيرا من أن يأكل من عمل يده» رواه البخاري|اعرف ميولك وقدراتك، واستشر أهل الخبرة في اختيار تخصصك.",
-"رسالة التخرج|الضحى ٤|«بلغوا عني ولو آية» رواه البخاري|النهاية بداية: خذ من مدرستك العلم والأخلاق وانطلق خدمة لدينك ووطنك."]}
+window.RADIO = window.RADIO || [];
+RADIO.push({c:"الإيمان والعبادات", e:"🕌", items:[
+{t:"الصلاة نور المؤمن",
+ q:["البقرة: ٢٣٨","حافظوا على الصلوات والصلاة الوسطى وقوموا لله قانتين"],
+ h:["قال رسول الله ﷺ: «بين الرجل وبين الشرك والكفر ترك الصلاة»","رواه مسلم"],
+ k:"الصلاة صلة بين العبد وربه، يقف فيها المسلم خمس مرات كل يوم ليجدد صلته بالله ويطلب منه العون. من حافظ على صلاته في وقتها انتظم يومه وارتاح قلبه، ومن ضيّعها فهو لما سواها أضيع. فلنحرص يا زملائي على صلاة الظهر جماعة في مصلى المدرسة، ولنعوّد أنفسنا على الصلاة في أول وقتها.",
+ f:["الصلاة فُرضت ليلة الإسراء والمعراج قبل الهجرة.","عدد ركعات الفرائض في اليوم والليلة سبع عشرة ركعة.","صلاة الجماعة تفضل صلاة الفرد بسبع وعشرين درجة كما في الصحيحين."],
+ w:"من حافظ على صلاته، حفظ الله له يومه.",
+ s:["كم عدد ركعات الفرائض في اليوم والليلة؟","سبع عشرة ركعة."]},
+{t:"القرآن ربيع القلوب",
+ q:["الإسراء: ٩","إن هذا القرآن يهدي للتي هي أقوم ويبشر المؤمنين الذين يعملون الصالحات أن لهم أجرا كبيرا"],
+ h:["قال رسول الله ﷺ: «خيركم من تعلم القرآن وعلمه»","رواه البخاري"],
+ k:"القرآن الكريم كلام الله، فيه الهداية والشفاء والطمأنينة. ومن جعل له وردًا يوميًا ولو صفحة واحدة وجد البركة في وقته وفهمه. فلنجعل للقرآن نصيبًا من يومنا، قراءةً وحفظًا وتدبرًا، فهو خير صاحب في الدنيا وشفيع لأصحابه يوم القيامة.",
+ f:["عدد سور القرآن الكريم مئة وأربع عشرة سورة.","أطول سورة في القرآن سورة البقرة، وأقصرها سورة الكوثر.","أول ما نزل من القرآن قوله تعالى: «اقرأ باسم ربك الذي خلق»."],
+ w:"اجعل القرآن ربيع قلبك، يزهر لك يومك.",
+ s:["كم عدد أجزاء القرآن الكريم؟","ثلاثون جزءًا."]},
+{t:"ألا بذكر الله تطمئن القلوب",
+ q:["الرعد: ٢٨","الذين آمنوا وتطمئن قلوبهم بذكر الله ألا بذكر الله تطمئن القلوب"],
+ h:["قال رسول الله ﷺ: «كلمتان خفيفتان على اللسان، ثقيلتان في الميزان، حبيبتان إلى الرحمن: سبحان الله وبحمده، سبحان الله العظيم»","متفق عليه"],
+ k:"ذكر الله عبادة سهلة لا تحتاج وقتًا ولا جهدًا، تستطيع أن تذكر الله وأنت في طريقك إلى المدرسة أو بين الحصص. والذكر يشرح الصدر ويطرد القلق، وهو حصن للمسلم من كل شر. فلنحافظ على أذكار الصباح والمساء، ولنجعل ألسنتنا رطبة بذكر الله.",
+ f:["آية الكرسي أعظم آية في كتاب الله كما في صحيح مسلم.","«لا حول ولا قوة إلا بالله» كنز من كنوز الجنة كما أخبر النبي ﷺ.","سورة الإخلاص تعدل ثلث القرآن."],
+ w:"قلبٌ يذكر الله لا يعرف الوحشة.",
+ s:["ما أعظم آية في القرآن الكريم؟","آية الكرسي."]},
+{t:"الدعاء سلاح المؤمن",
+ q:["البقرة: ١٨٦","وإذا سألك عبادي عني فإني قريب أجيب دعوة الداع إذا دعان فليستجيبوا لي وليؤمنوا بي لعلهم يرشدون"],
+ h:["قال رسول الله ﷺ: «الدعاء هو العبادة»","رواه أبو داود والترمذي"],
+ k:"الدعاء باب مفتوح لا يُغلق، تطرقه في كل وقت فتجد ربًا كريمًا قريبًا يجيب. ادعُ الله لنفسك بالتوفيق في دراستك، ولوالديك بالصحة، ولوطنك بالأمن. ولا تستعجل الإجابة، فالله يعطيك ما تطلب أو يدفع عنك من السوء مثله أو يدخره لك في الآخرة.",
+ f:["الدعاء بين الأذان والإقامة لا يُرد كما في الحديث الذي رواه أبو داود والترمذي.","دعوة المسلم لأخيه بظهر الغيب مستجابة، وعند رأسه ملك يقول: ولك بمثل، رواه مسلم.","في يوم الجمعة ساعة لا يسأل العبد فيها ربه شيئًا إلا أعطاه."],
+ w:"من أكثر طرق الباب، يوشك أن يُفتح له.",
+ s:["ما الدعاء الذي كان النبي ﷺ يكثر منه؟","ربنا آتنا في الدنيا حسنة وفي الآخرة حسنة وقنا عذاب النار."]},
+{t:"الاستغفار مفتاح الخيرات",
+ q:["نوح: ١٠ – ١١","فقلت استغفروا ربكم إنه كان غفارا ۝ يرسل السماء عليكم مدرارا"],
+ h:["قال رسول الله ﷺ: «والله إني لأستغفر الله وأتوب إليه في اليوم أكثر من سبعين مرة»","رواه البخاري"],
+ k:"إذا كان النبي ﷺ وهو المغفور له يستغفر الله أكثر من سبعين مرة في اليوم، فكيف بنا ونحن أحوج إلى المغفرة؟ الاستغفار يمحو الذنوب، ويفتح أبواب الرزق، ويفرّج الهموم. فلنجعل لنا وردًا من الاستغفار في يومنا، ولنتعلم سيد الاستغفار ونحفظه.",
+ f:["سيد الاستغفار هو: «اللهم أنت ربي لا إله إلا أنت خلقتني وأنا عبدك…» ورواه البخاري.","ذكرت سورة نوح أن الاستغفار سبب لنزول المطر وزيادة الأموال والبنين.","من قال سيد الاستغفار موقنًا به فمات من يومه فهو من أهل الجنة."],
+ w:"استغفر كثيرًا، فالاستغفار يفتح الأبواب المغلقة.",
+ s:["ماذا تسمى أفضل صيغة للاستغفار؟","سيد الاستغفار."]},
+{t:"توكّل على الله",
+ q:["الطلاق: ٢ – ٣","ومن يتق الله يجعل له مخرجا ۝ ويرزقه من حيث لا يحتسب ومن يتوكل على الله فهو حسبه"],
+ h:["قال رسول الله ﷺ: «لو أنكم كنتم توكلون على الله حق توكله لرزقتم كما يرزق الطير، تغدو خماصا وتروح بطانا»","رواه الترمذي"],
+ k:"التوكل على الله أن تعمل ما عليك ثم تترك النتائج لله. فالطالب المتوكل يذاكر ويجتهد ويأخذ بالأسباب، ثم يدخل الاختبار مطمئنًا واثقًا بربه. أما ترك المذاكرة بحجة التوكل فهو تواكل لا يرضاه الله. فاعمل بجد، وتوكل على الله بصدق.",
+ f:["قال النبي ﷺ لرجل سأله عن ناقته: «اعقلها وتوكل»، رواه الترمذي.","«حسبنا الله ونعم الوكيل» قالها إبراهيم عليه السلام حين أُلقي في النار، رواه البخاري.","معنى «تغدو خماصًا» أي تخرج أول النهار جائعة."],
+ w:"اعمل كأن كل شيء بيدك، وتوكل كأن كل شيء بيد الله.",
+ s:["ماذا قال إبراهيم عليه السلام حين أُلقي في النار؟","حسبنا الله ونعم الوكيل."]},
+{t:"الصبر مفتاح الفرج",
+ q:["الزمر: ١٠","إنما يوفى الصابرون أجرهم بغير حساب"],
+ h:["قال رسول الله ﷺ: «عجبا لأمر المؤمن، إن أمره كله خير، وليس ذاك لأحد إلا للمؤمن، إن أصابته سراء شكر فكان خيرا له، وإن أصابته ضراء صبر فكان خيرا له»","رواه مسلم"],
+ k:"الحياة فيها أيام سهلة وأيام صعبة، والمؤمن يشكر في الرخاء ويصبر في الشدة. والصبر لا يعني الاستسلام، بل الثبات والاستمرار رغم التعب. فصبرك على المذاكرة وعلى صعوبة بعض المواد هو الطريق إلى النجاح، ومن صبر ظفر.",
+ f:["ذُكر الصبر في القرآن الكريم في أكثر من تسعين موضعًا.","الصبر ثلاثة أنواع: صبر على طاعة الله، وصبر عن معصيته، وصبر على أقداره.","نبي الله أيوب عليه السلام يُضرب به المثل في الصبر على المرض."],
+ w:"الصبر مرٌّ في أوله، حلوٌ في آخره.",
+ s:["من النبي الذي اشتهر بالصبر على المرض؟","أيوب عليه السلام."]},
+{t:"الإخلاص سر القبول",
+ q:["البينة: ٥","وما أمروا إلا ليعبدوا الله مخلصين له الدين حنفاء ويقيموا الصلاة ويؤتوا الزكاة وذلك دين القيمة"],
+ h:["قال رسول الله ﷺ: «إنما الأعمال بالنيات، وإنما لكل امرئ ما نوى»","متفق عليه"],
+ k:"الإخلاص أن تعمل العمل لله وحده، لا لمدح الناس ولا لثنائهم. وبالنية الصالحة تتحول العادات إلى عبادات، فمذاكرتك بنية نفع أمتك ووطنك عبادة، ونومك لتتقوى على الطاعة عبادة. فلنصلح نياتنا، فالله لا ينظر إلى صورنا ولكن ينظر إلى قلوبنا وأعمالنا.",
+ f:["حديث «إنما الأعمال بالنيات» هو أول حديث في صحيح البخاري.","سُميت سورة الإخلاص بهذا الاسم لأنها خالصة في توحيد الله.","محل النية القلب، ولا يُشرع التلفظ بها في العبادات."],
+ w:"النية الصادقة تجعل العمل الصغير كبيرًا.",
+ s:["ما أول حديث في صحيح البخاري؟","حديث «إنما الأعمال بالنيات»."]},
+{t:"باب التوبة مفتوح",
+ q:["الزمر: ٥٣","قل يا عبادي الذين أسرفوا على أنفسهم لا تقنطوا من رحمة الله إن الله يغفر الذنوب جميعا إنه هو الغفور الرحيم"],
+ h:["قال رسول الله ﷺ: «كل ابن آدم خطاء، وخير الخطائين التوابون»","رواه الترمذي"],
+ k:"كلنا نخطئ، لكن الخطأ الحقيقي أن نستمر فيه. والله سبحانه يفرح بتوبة عبده، ويبدل السيئات حسنات لمن تاب وأصلح. فلا تيأس مهما كان ذنبك، وارجع إلى الله بقلب صادق، واعتذر لمن أخطأت في حقه، فهذه بداية جديدة لصفحة بيضاء.",
+ f:["شروط التوبة: الإقلاع عن الذنب، والندم عليه، والعزم على عدم العودة، ورد الحقوق لأهلها.","أخبر النبي ﷺ أن الله أشد فرحًا بتوبة عبده من رجل وجد راحلته بعد أن أضاعها، متفق عليه.","باب التوبة مفتوح حتى تطلع الشمس من مغربها كما في صحيح مسلم."],
+ w:"ليس العيب أن تخطئ، العيب أن تستمر في الخطأ.",
+ s:["اذكر شروط التوبة.","الإقلاع والندم والعزم على عدم العودة، ورد الحقوق إن كانت لآدمي."]},
+{t:"الله يراك",
+ q:["العلق: ١٤","ألم يعلم بأن الله يرى"],
+ h:["قال رسول الله ﷺ عن الإحسان: «أن تعبد الله كأنك تراه، فإن لم تكن تراه فإنه يراك»","رواه مسلم"],
+ k:"مراقبة الله تعني أن تتذكر أن الله يراك في كل وقت وفي كل مكان، في الفصل وفي البيت وأمام شاشة الجوال. والطالب الذي يراقب الله لا يغش في اختبار، ولا يؤذي زميلًا، ولا يقول ما لا يرضي الله وإن غاب عنه الناس. فاجعل هذه الآية أمام عينيك دائمًا.",
+ f:["حديث جبريل عليه السلام علّم فيه النبي ﷺ مراتب الدين: الإسلام والإيمان والإحسان.","من أسماء الله الحسنى «الرقيب» و«الشهيد».","الإحسان هو أعلى مراتب الدين."],
+ w:"إذا خلوت يومًا فلا تقل خلوت، ولكن قل عليّ رقيب.",
+ s:["ما مراتب الدين الثلاث؟","الإسلام، والإيمان، والإحسان."]}
+]});
+</script>
+<script>
+window.RADIO = window.RADIO || [];
+RADIO.push({c:"الأخلاق والقيم", e:"🤝", items:[
+{t:"الصدق طريق الجنة",
+ q:["التوبة: ١١٩","يا أيها الذين آمنوا اتقوا الله وكونوا مع الصادقين"],
+ h:["قال رسول الله ﷺ: «إن الصدق يهدي إلى البر، وإن البر يهدي إلى الجنة»","متفق عليه"],
+ k:"الصدق زينة الإنسان، به يثق الناس فيك ويحبونك. والطالب الصادق يعترف بخطئه ولا يبحث عن الأعذار الكاذبة، وصديقه يطمئن إليه. وقد يظن البعض أن الكذب ينجيه من موقف صعب، لكن الحقيقة أن الصدق ينجي ولو بعد حين، والكذب يفضح صاحبه ولو بعد حين.",
+ f:["كان النبي ﷺ يُلقّب قبل البعثة بالصادق الأمين.","لُقّب أبو بكر رضي الله عنه بالصدّيق لتصديقه النبي ﷺ في حادثة الإسراء.","الكذب من علامات النفاق كما في الحديث الصحيح."],
+ w:"الصدق يُنجي ولو بعد حين.",
+ s:["لماذا لُقّب أبو بكر رضي الله عنه بالصدّيق؟","لتصديقه النبي ﷺ في حادثة الإسراء والمعراج."]},
+{t:"الأمانة شرف الإنسان",
+ q:["النساء: ٥٨","إن الله يأمركم أن تؤدوا الأمانات إلى أهلها وإذا حكمتم بين الناس أن تحكموا بالعدل"],
+ h:["قال رسول الله ﷺ: «آية المنافق ثلاث: إذا حدث كذب، وإذا وعد أخلف، وإذا اؤتمن خان»","متفق عليه"],
+ k:"الأمانة ليست مالًا تحفظه فقط، بل هي وقتك الذي ستُسأل عنه، وعلمك الذي تتعلمه، وكلمتك التي تقولها، وسر صديقك الذي ائتمنك عليه. والاختبار أمانة، والغش فيه خيانة لهذه الأمانة. فكن أمينًا في كل شيء، تكن محبوبًا عند الله وعند الناس.",
+ f:["ترك النبي ﷺ علي بن أبي طالب في مكة يوم الهجرة ليرد الأمانات إلى أهلها.","الأمانة عرضها الله على السماوات والأرض والجبال فأبين أن يحملنها كما في سورة الأحزاب.","من صور الأمانة: المحافظة على ممتلكات المدرسة."],
+ w:"من خان الأمانة، خسر ثقة الناس.",
+ s:["من الصحابي الذي رد الأمانات عن النبي ﷺ يوم الهجرة؟","علي بن أبي طالب رضي الله عنه."]},
+{t:"من تواضع لله رفعه",
+ q:["لقمان: ١٨","ولا تصعر خدك للناس ولا تمش في الأرض مرحا إن الله لا يحب كل مختال فخور"],
+ h:["قال رسول الله ﷺ: «وما تواضع أحد لله إلا رفعه الله»","رواه مسلم"],
+ k:"التواضع أن تعرف قدرك، فلا تتكبر على أحد بعلمك أو مالك أو شكلك. والمتفوق الحقيقي يساعد زملاءه ولا يتعالى عليهم، ويحترم عامل المدرسة كما يحترم المدير. وقد كان النبي ﷺ أعظم الناس قدرًا، ومع ذلك كان يجلس مع الفقراء ويخدم أهله.",
+ f:["كان النبي ﷺ يخصف نعله ويخيط ثوبه ويكون في خدمة أهله.","سورة لقمان فيها وصايا لقمان الحكيم لابنه.","السنبلة الممتلئة تنحني، والفارغة ترفع رأسها."],
+ w:"كلما ازداد علم الإنسان، ازداد تواضعه.",
+ s:["ما اسم السورة التي فيها وصايا لقمان لابنه؟","سورة لقمان."]},
+{t:"القوي من يملك نفسه",
+ q:["آل عمران: ١٣٤","الذين ينفقون في السراء والضراء والكاظمين الغيظ والعافين عن الناس والله يحب المحسنين"],
+ h:["قال رسول الله ﷺ: «ليس الشديد بالصرعة، إنما الشديد الذي يملك نفسه عند الغضب»","متفق عليه"],
+ k:"قد يستفزك زميل بكلمة أو تصرف، فتشعر بالغضب. هنا يظهر الفرق بين القوي والضعيف، فالقوي يمسك لسانه ويده ويهدأ، والضعيف يندفع ثم يندم. وقد علمنا النبي ﷺ أن نستعيذ بالله من الشيطان عند الغضب، وأن نغير جلستنا، فالكلمة التي تخرج وقت الغضب لا تعود.",
+ f:["قال النبي ﷺ لأشج عبد القيس: «إن فيك خصلتين يحبهما الله: الحلم والأناة»، رواه مسلم.","من علاج الغضب: الاستعاذة بالله، والسكوت، وتغيير الهيئة من قيام إلى جلوس.","الغضب يرفع ضغط الدم ويُسرّع ضربات القلب."],
+ w:"لا تتخذ قرارًا وأنت غاضب.",
+ s:["ما الخصلتان اللتان يحبهما الله في حديث أشج عبد القيس؟","الحلم والأناة."]},
+{t:"إنك لعلى خلق عظيم",
+ q:["القلم: ٤","وإنك لعلى خلق عظيم"],
+ h:["قال رسول الله ﷺ: «إن من أحبكم إلي وأقربكم مني مجلسا يوم القيامة أحاسنكم أخلاقا»","رواه الترمذي"],
+ k:"حسن الخلق كلمة تجمع كل خير: الابتسامة، والكلمة الطيبة، واحترام الآخرين، والصبر عليهم. وهو أثقل ما يوضع في ميزان المسلم يوم القيامة. وقد أثنى الله على نبيه ﷺ بحسن خلقه، فلنجعله قدوتنا في تعاملنا مع معلمينا وزملائنا وأهلنا.",
+ f:["أخبر النبي ﷺ أنه ما من شيء أثقل في الميزان من حسن الخلق، رواه الترمذي.","سُئلت عائشة رضي الله عنها عن خلق النبي ﷺ فقالت: «كان خلقه القرآن»، رواه مسلم.","قال النبي ﷺ: «إنما بُعثت لأتمم صالح الأخلاق»."],
+ w:"الأخلاق مرآة تعكس تربية الإنسان.",
+ s:["كيف وصفت عائشة رضي الله عنها خلق النبي ﷺ؟","قالت: كان خلقه القرآن."]},
+{t:"الوفاء بالعهد",
+ q:["الإسراء: ٣٤","وأوفوا بالعهد إن العهد كان مسؤولا"],
+ h:["قال رسول الله ﷺ: «المسلمون على شروطهم»","رواه أبو داود"],
+ k:"الوفاء أن تفي بوعدك وتحفظ كلمتك. فإذا وعدت زميلك بمساعدته فساعده، وإذا وعدت والديك بأمر فنفّذه. والإنسان الذي يفي بوعوده يصبح موضع ثقة الجميع، أما من يعد ولا يفي فيفقد احترام الناس. فلا تَعِد إلا بما تستطيع، وإذا وعدت فأوفِ.",
+ f:["يُضرب المثل عند العرب في الوفاء بالسموأل فيقال: «أوفى من السموأل».","كان النبي ﷺ يفي بعهوده حتى مع أعدائه، كما في صلح الحديبية.","إخلاف الوعد من علامات النفاق."],
+ w:"وعد الحر دين عليه.",
+ s:["بمن يُضرب المثل في الوفاء عند العرب؟","بالسموأل."]},
+{t:"الراحمون يرحمهم الرحمن",
+ q:["الأنبياء: ١٠٧","وما أرسلناك إلا رحمة للعالمين"],
+ h:["قال رسول الله ﷺ: «الراحمون يرحمهم الرحمن، ارحموا من في الأرض يرحمكم من في السماء»","رواه أبو داود والترمذي"],
+ k:"الرحمة خلق عظيم يجعل الإنسان يشعر بغيره، فيرحم الصغير والضعيف والمريض وحتى الحيوان. والطالب الرحيم لا يسخر من زميل ضعيف في دراسته بل يعينه، ولا يضحك على من أخطأ بل يستر عليه. ومن رحم الناس رحمه الله.",
+ f:["أخبر النبي ﷺ أن الله جعل الرحمة مئة جزء، أنزل منها جزءًا واحدًا يتراحم به الخلق، متفق عليه.","«الرحمن» و«الرحيم» اسمان من أسماء الله مشتقان من الرحمة.","تبدأ كل سور القرآن بالبسملة إلا سورة التوبة."],
+ w:"كن رحيمًا، فكل من تقابله يخوض معركة لا تعلم عنها.",
+ s:["ما السورة الوحيدة التي لا تبدأ بالبسملة؟","سورة التوبة."]},
+{t:"العدل أساس الملك",
+ q:["النحل: ٩٠","إن الله يأمر بالعدل والإحسان وإيتاء ذي القربى وينهى عن الفحشاء والمنكر والبغي يعظكم لعلكم تذكرون"],
+ h:["قال رسول الله ﷺ: «إن المقسطين عند الله على منابر من نور»","رواه مسلم"],
+ k:"العدل أن تعطي كل ذي حق حقه، وأن تحكم بالحق ولو على نفسك أو صديقك. والطالب العادل لا يظلم زميله، ولا يتحيز لصديقه في خلاف، ويقول الحق ولو كان مرًا. وبالعدل تستقيم المجتمعات وتطمئن النفوس، وبالظلم تخرب الديار.",
+ f:["لُقّب عمر بن الخطاب رضي الله عنه بالفاروق لأنه فرق الله به بين الحق والباطل.","آية «إن الله يأمر بالعدل والإحسان» يختم بها كثير من الخطباء خطبة الجمعة.","الظلم ظلمات يوم القيامة كما في الحديث المتفق عليه."],
+ w:"العدل أساس الملك.",
+ s:["من الصحابي الذي لُقّب بالفاروق؟","عمر بن الخطاب رضي الله عنه."]},
+{t:"الحياء زينة",
+ q:["القصص: ٢٥","فجاءته إحداهما تمشي على استحياء قالت إن أبي يدعوك ليجزيك أجر ما سقيت لنا"],
+ h:["قال رسول الله ﷺ: «الحياء لا يأتي إلا بخير»","متفق عليه"],
+ k:"الحياء خلق يمنع صاحبه من فعل القبيح، ويدفعه إلى فعل الجميل. فالطالب الحيي يحترم معلمه، ويغض بصره، ويختار كلماته. وليس الحياء خجلًا يمنعك من السؤال أو المشاركة، بل هو أدب يزين شخصيتك. ومن قلّ حياؤه قلّ ورعه.",
+ f:["قال النبي ﷺ: «الحياء شعبة من الإيمان»، متفق عليه.","عثمان بن عفان رضي الله عنه كانت تستحي منه الملائكة كما في صحيح مسلم.","الحياء الحقيقي لا يمنع من طلب العلم والسؤال عنه."],
+ w:"الحياء زينة الرجال.",
+ s:["من الصحابي الذي كانت تستحي منه الملائكة؟","عثمان بن عفان رضي الله عنه."]},
+{t:"احفظ لسانك",
+ q:["ق: ١٨","ما يلفظ من قول إلا لديه رقيب عتيد"],
+ h:["قال رسول الله ﷺ: «من كان يؤمن بالله واليوم الآخر فليقل خيرا أو ليصمت»","متفق عليه"],
+ k:"اللسان صغير في حجمه، كبير في أثره. كلمة واحدة قد ترفع صاحبها، وكلمة قد تهدم صداقة أو تجرح قلبًا. فلنحذر من الغيبة والسخرية والسب، ولنعوّد ألسنتنا على الكلمة الطيبة. وقبل أن تتكلم اسأل نفسك: هل كلامي خير؟ فإن لم يكن فالصمت أفضل.",
+ f:["الغيبة كما عرّفها النبي ﷺ: «ذكرك أخاك بما يكره»، رواه مسلم.","الرقيب والعتيد ملكان يكتبان أعمال الإنسان.","الكلمة الطيبة صدقة كما أخبر النبي ﷺ."],
+ w:"لسانك حصانك، إن صنته صانك.",
+ s:["كيف عرّف النبي ﷺ الغيبة؟","ذكرك أخاك بما يكره."]}
+]});
+</script>
+<script>
+window.RADIO = window.RADIO || [];
+RADIO.push({c:"الوطن والانتماء", e:"🇸🇦", items:[
+{t:"وطني هويتي",
+ q:["البقرة: ١٢٦","وإذ قال إبراهيم رب اجعل هذا بلدا آمنا وارزق أهله من الثمرات من آمن منهم بالله واليوم الآخر"],
+ h:["قال رسول الله ﷺ: «لا يؤمن أحدكم حتى يحب لأخيه ما يحب لنفسه»","متفق عليه"],
+ k:"الانتماء للوطن ليس كلمات نرددها، بل أفعال نعيشها كل يوم. أن تحترم أنظمة وطنك، وأن تحب لأبناء وطنك ما تحب لنفسك، وأن تجتهد في دراستك لتكون لبنة صالحة في بنائه. فالمواطن الصالح هو الذي يقدم لوطنه قبل أن يسأل ماذا قدم له وطنه.",
+ f:["تبلغ مساحة المملكة العربية السعودية أكثر من مليوني كيلومتر مربع.","تتكون المملكة من ثلاث عشرة منطقة إدارية.","تحتل المملكة معظم مساحة شبه الجزيرة العربية."],
+ w:"حب الوطن عمل، لا مجرد شعار.",
+ s:["كم عدد المناطق الإدارية في المملكة؟","ثلاث عشرة منطقة."]},
+{t:"نعمة الأمن",
+ q:["قريش: ٣ – ٤","فليعبدوا رب هذا البيت ۝ الذي أطعمهم من جوع وآمنهم من خوف"],
+ h:["قال رسول الله ﷺ: «من أصبح منكم آمنا في سربه، معافى في جسده، عنده قوت يومه، فكأنما حيزت له الدنيا»","رواه الترمذي"],
+ k:"ننام في بيوتنا آمنين، ونخرج إلى مدارسنا مطمئنين، وهذه نعمة عظيمة لا يعرف قيمتها إلا من فقدها. والأمن مسؤولية الجميع، فكل واحد منا رجل أمن في مكانه، يحافظ على النظام، ويبلغ عن الخطر، ولا ينشر ما يثير الفتنة. فلنشكر الله على هذه النعمة ونحافظ عليها.",
+ f:["دعا إبراهيم عليه السلام لمكة بالأمن قبل أن يدعو لها بالرزق.","امتن الله على قريش بنعمتين: الإطعام من الجوع، والأمن من الخوف.","معنى «آمنًا في سربه» أي آمنًا في بيته وأهله."],
+ w:"الأمن نعمة، لا يعرف قيمتها إلا من فقدها.",
+ s:["ما السورة التي ذكرت نعمتي الإطعام والأمن؟","سورة قريش."]},
+{t:"السمع والطاعة",
+ q:["النساء: ٥٩","يا أيها الذين آمنوا أطيعوا الله وأطيعوا الرسول وأولي الأمر منكم"],
+ h:["قال رسول الله ﷺ: «على المرء المسلم السمع والطاعة فيما أحب وكره، ما لم يؤمر بمعصية»","متفق عليه"],
+ k:"أمرنا الله بطاعته وطاعة رسوله وطاعة ولاة الأمر، لأن بها تجتمع الكلمة ويستقر المجتمع. وطاعة ولي الأمر تبدأ من احترام الأنظمة الصغيرة: نظام المرور، ونظام المدرسة، ونظام الطابور. فالمجتمع المنظم مجتمع قوي، والفوضى بداية الضعف والتفرق.", f:["يقوم نظام الحكم في المملكة على كتاب الله وسنة رسوله ﷺ.","صدر النظام الأساسي للحكم في المملكة عام ١٤١٢هـ.","البيعة لولي الأمر سنة متبعة منذ عهد الخلفاء الراشدين."],
+ w:"النظام أساس القوة، والفوضى طريق الضعف.",
+ s:["على ماذا يقوم نظام الحكم في المملكة؟","على كتاب الله وسنة رسوله ﷺ."]},
+{t:"رؤية ٢٠٣٠ وطن طموح",
+ q:["التوبة: ١٠٥","وقل اعملوا فسيرى الله عملكم ورسوله والمؤمنون"],
+ h:["قال رسول الله ﷺ: «إن الله يحب معالي الأمور ويكره سفسافها»","رواه الطبراني"],
+ k:"رؤية المملكة ٢٠٣٠ حلم كبير يتحقق بسواعد أبناء الوطن. ونحن الطلاب جزء أساسي من هذه الرؤية، فنحن من سيقود مشاريعها ويحقق أهدافها. فلنطمح لمعالي الأمور، ولنستعد بالعلم والمهارة والأخلاق، لنكون جيلًا يرفع اسم وطنه بين الأمم.",
+ f:["أُطلقت رؤية المملكة ٢٠٣٠ عام ٢٠١٦م.","ترتكز الرؤية على ثلاثة محاور: مجتمع حيوي، واقتصاد مزدهر، ووطن طموح.","من مشاريع الرؤية الكبرى: نيوم، والقدية، ومشروع البحر الأحمر."],
+ w:"الطموح بلا عمل حلم، والعمل بلا طموح تعب.",
+ s:["ما المحاور الثلاثة لرؤية المملكة ٢٠٣٠؟","مجتمع حيوي، واقتصاد مزدهر، ووطن طموح."]},
+{t:"بلاد الحرمين",
+ q:["آل عمران: ٩٦","إن أول بيت وضع للناس للذي ببكة مباركا وهدى للعالمين"],
+ h:["قال رسول الله ﷺ: «لا تشد الرحال إلا إلى ثلاثة مساجد: المسجد الحرام، ومسجد الرسول ﷺ، والمسجد الأقصى»","متفق عليه"],
+ k:"شرّف الله بلادنا بأن جعل فيها الحرمين الشريفين، قبلة المسلمين ومهوى أفئدتهم. ويأتي الملايين كل عام للحج والعمرة والزيارة، فتستقبلهم المملكة بالخدمة والرعاية. وهذا شرف عظيم ومسؤولية كبيرة، فلنكن خير سفراء لبلادنا في أخلاقنا وتعاملنا.",
+ f:["الصلاة في المسجد الحرام تعدل مئة ألف صلاة فيما سواه.","بكّة اسم من أسماء مكة المكرمة.","يُلقّب ملوك المملكة بلقب «خادم الحرمين الشريفين»."],
+ w:"شرف المكان يزيد المسؤولية.",
+ s:["ما أول بيت وُضع للناس؟","الكعبة المشرفة في مكة المكرمة."]},
+{t:"ممتلكاتنا مسؤوليتنا",
+ q:["الأعراف: ٥٦","ولا تفسدوا في الأرض بعد إصلاحها وادعوه خوفا وطمعا إن رحمت الله قريب من المحسنين"],
+ h:["قال رسول الله ﷺ: «لا ضرر ولا ضرار»","رواه ابن ماجه"],
+ k:"الطاولة التي تجلس عليها، والجدار الذي تمر بجانبه، والحديقة التي تلعب فيها، كلها ممتلكات عامة دُفع فيها المال لخدمتك وخدمة غيرك. والعبث بها أو الكتابة عليها إفساد لا يليق بطالب واعٍ. فلنحافظ على مدرستنا وشوارعنا وحدائقنا كما نحافظ على بيوتنا.",
+ f:["الممتلكات العامة ملك لجميع أفراد المجتمع.","تُصرف مبالغ كبيرة سنويًا لإصلاح ما يتلفه العبث والإهمال.","الكتابة على الجدران تشوّه المظهر الحضاري للمدن."],
+ w:"احترامك للمكان يعكس احترامك لنفسك.",
+ s:["لمن تعود الممتلكات العامة؟","لجميع أفراد المجتمع."]},
+{t:"يدًا واحدة",
+ q:["آل عمران: ١٠٣","واعتصموا بحبل الله جميعا ولا تفرقوا واذكروا نعمت الله عليكم إذ كنتم أعداء فألف بين قلوبكم فأصبحتم بنعمته إخوانا"],
+ h:["قال رسول الله ﷺ: «مثل المؤمنين في توادهم وتراحمهم وتعاطفهم مثل الجسد، إذا اشتكى منه عضو تداعى له سائر الجسد بالسهر والحمى»","متفق عليه"],
+ k:"قوة الوطن في وحدة أبنائه، وضعفه في تفرقهم. وقد اجتمعت هذه البلاد بعد شتات على كلمة التوحيد، فصارت أسرة واحدة من شمالها إلى جنوبها. فلنحذر من كل ما يفرّق: العنصرية، والتعصب، والسخرية من الآخرين، ولنكن كالجسد الواحد.",
+ f:["توحّدت المملكة على يد الملك عبدالعزيز بعد أكثر من ثلاثين عامًا من العمل.","العلم السعودي يحمل كلمة التوحيد التي اجتمعت عليها البلاد.","التعصب القبلي والمناطقي من أكبر أسباب الفرقة."],
+ w:"العصا الواحدة تنكسر، والعصي المجتمعة لا تنكسر.",
+ s:["بماذا شبّه النبي ﷺ المؤمنين في تراحمهم؟","بالجسد الواحد."]},
+{t:"حماة الوطن",
+ q:["الأنفال: ٦٠","وأعدوا لهم ما استطعتم من قوة ومن رباط الخيل ترهبون به عدو الله وعدوكم"],
+ h:["قال رسول الله ﷺ: «عينان لا تمسهما النار: عين بكت من خشية الله، وعين باتت تحرس في سبيل الله»","رواه الترمذي"],
+ k:"هناك رجال يسهرون لننام، ويقفون على الحدود في الحر والبرد لنعيش في أمان. إنهم جنودنا البواسل ورجال أمننا الأوفياء. ومن حقهم علينا أن ندعو لهم، ونقدّر تضحياتهم، ونحفظ أسرهم، ونتعاون معهم في حفظ الأمن. فتحية لكل من يحرس هذا الوطن.",
+ f:["قال النبي ﷺ: «رباط يوم في سبيل الله خير من الدنيا وما عليها»، رواه البخاري.","الرباط هو حراسة الثغور والحدود.","رجال الأمن يعملون على مدار الساعة طوال أيام السنة."],
+ w:"شكرًا لمن يسهر لننام آمنين.",
+ s:["ما العينان اللتان لا تمسهما النار؟","عين بكت من خشية الله، وعين باتت تحرس في سبيل الله."]},
+{t:"قصة التوحيد",
+ q:["الرعد: ١١","إن الله لا يغير ما بقوم حتى يغيروا ما بأنفسهم"],
+ h:["قال رسول الله ﷺ: «يد الله مع الجماعة»","رواه الترمذي"],
+ k:"في فجر يوم من أيام عام ١٣١٩هـ دخل الملك عبدالعزيز الرياض مع رجال قليلين، لتبدأ رحلة التوحيد العظيمة. وبالعزيمة والصبر والإيمان جمع الله به شتات البلاد، فأصبحت المملكة العربية السعودية. وقصة التوحيد تعلمنا أن الأحلام الكبيرة تبدأ بخطوة شجاعة.",
+ f:["استرد الملك عبدالعزيز الرياض في الخامس من شوال عام ١٣١٩هـ الموافق ١٥ يناير ١٩٠٢م.","أُعلن توحيد المملكة باسم المملكة العربية السعودية في ٢١ جمادى الأولى ١٣٥١هـ الموافق ٢٣ سبتمبر ١٩٣٢م.","توفي الملك عبدالعزيز رحمه الله عام ١٣٧٣هـ في مدينة الطائف."],
+ w:"الأحلام الكبيرة تبدأ بخطوة شجاعة.",
+ s:["متى أُعلن توحيد المملكة؟","في ٢٣ سبتمبر ١٩٣٢م الموافق ٢١ جمادى الأولى ١٣٥١هـ."]},
+{t:"وطن يسابق الزمن",
+ q:["الضحى: ١١","وأما بنعمة ربك فحدث"],
+ h:["قال رسول الله ﷺ: «من لا يشكر الناس لا يشكر الله»","رواه أبو داود والترمذي"],
+ k:"تشهد بلادنا نهضة كبيرة في كل المجالات: في التعليم والصحة والاقتصاد والرياضة والسياحة والتقنية. وأصبحت المملكة وجهة عالمية تستضيف كبرى الأحداث. والتحدث بنعم الله شكر لها، وشكر من سخّرهم الله لخدمتنا من شكر الله. فلنفخر بوطننا ونسهم في نهضته.",
+ f:["المملكة العربية السعودية عضو في مجموعة العشرين لأكبر اقتصادات العالم.","تستضيف الرياض معرض إكسبو الدولي عام ٢٠٣٠م.","تستضيف المملكة بطولة كأس العالم لكرة القدم عام ٢٠٣٤م."],
+ w:"من شكر النعمة، حفظها.",
+ s:["ما المعرض الدولي الذي تستضيفه الرياض عام ٢٠٣٠م؟","معرض إكسبو ٢٠٣٠."]}
+]});
+</script>
+<script>
+window.RADIO = window.RADIO || [];
+RADIO.push({c:"العلم والتعلم", e:"📚", items:[
+{t:"العلم نور",
+ q:["الزمر: ٩","قل هل يستوي الذين يعلمون والذين لا يعلمون إنما يتذكر أولو الألباب"],
+ h:["قال رسول الله ﷺ: «من سلك طريقا يلتمس فيه علما سهل الله له به طريقا إلى الجنة»","رواه مسلم"],
+ k:"كل صباح تخرج فيه من بيتك إلى المدرسة هو خطوة في طريق إلى الجنة إذا صلحت نيتك. فالعلم يرفع صاحبه، ويفتح له أبواب الخير، ويجعله نافعًا لنفسه ولأمته. فلا تنظر إلى المدرسة على أنها واجب ثقيل، بل فرصة ذهبية لن تتكرر.",
+ f:["لم يأمر الله نبيه ﷺ بطلب الزيادة من شيء إلا من العلم.","كانت بغداد في العصر العباسي تضم «بيت الحكمة» أكبر مراكز العلم في زمانها.","أول كلمة نزلت من القرآن هي «اقرأ»."],
+ w:"العلم يرفع بيتًا لا عماد له.",
+ s:["ما الشيء الوحيد الذي أمر الله نبيه ﷺ بطلب الزيادة منه؟","العلم: «وقل رب زدني علما»."]},
+{t:"اقرأ",
+ q:["العلق: ١ – ٥","اقرأ باسم ربك الذي خلق ۝ خلق الإنسان من علق ۝ اقرأ وربك الأكرم ۝ الذي علم بالقلم ۝ علم الإنسان ما لم يعلم"],
+ h:["قال رسول الله ﷺ: «إذا مات الإنسان انقطع عنه عمله إلا من ثلاثة: إلا من صدقة جارية، أو علم ينتفع به، أو ولد صالح يدعو له»","رواه مسلم"],
+ k:"القراءة غذاء العقل كما أن الطعام غذاء الجسد. والقارئ يعيش أعمارًا كثيرة، ويسافر إلى بلدان لم يزرها، ويتعلم من تجارب غيره. فاجعل لك كتابًا تقرأ منه ولو عشر صفحات يوميًا، وستجد بعد سنة أنك قرأت آلاف الصفحات وتغير تفكيرك.",
+ f:["أول ما نزل من القرآن خمس آيات من سورة العلق.","قراءة عشر صفحات يوميًا تعني أكثر من ثلاثة آلاف صفحة في السنة.","القراءة المنتظمة تقوي الذاكرة وتزيد الحصيلة اللغوية."],
+ w:"خير جليس في الزمان كتاب.",
+ s:["كم آية نزلت في أول الوحي؟","خمس آيات من أول سورة العلق."]},
+{t:"تعلّم بنفسك",
+ q:["طه: ١١٤","فتعالى الله الملك الحق ولا تعجل بالقرآن من قبل أن يقضى إليك وحيه وقل رب زدني علما"],
+ h:["كان رسول الله ﷺ يقول: «اللهم انفعني بما علمتني، وعلمني ما ينفعني، وزدني علما»","رواه الترمذي وابن ماجه"],
+ k:"لم يعد التعلم محصورًا في الفصل، فاليوم يمكنك أن تتعلم لغة أو مهارة أو برمجة من جوالك. والطالب الناجح لا ينتظر المعلم ليشرح له كل شيء، بل يبحث ويسأل ويجرّب. فاستثمر وقتك في التعلم الذاتي، واجعل لك هدفًا تتعلمه كل شهر.",
+ f:["التعلم الذاتي من أهم مهارات القرن الحادي والعشرين.","منصة «مدرستي» توفر للطالب دروسًا ومصادر تعليمية في أي وقت.","تكرار المراجعة على فترات متباعدة يثبت المعلومة أكثر من الحفظ مرة واحدة."],
+ w:"المعلم يفتح لك الباب، وأنت من يدخل.",
+ s:["اذكر دعاء النبي ﷺ في طلب العلم النافع.","اللهم انفعني بما علمتني، وعلمني ما ينفعني، وزدني علما."]},
+{t:"عقول مبدعة",
+ q:["العنكبوت: ٢٠","قل سيروا في الأرض فانظروا كيف بدأ الخلق ثم الله ينشئ النشأة الآخرة إن الله على كل شيء قدير"],
+ h:["قال رسول الله ﷺ: «من سن في الإسلام سنة حسنة فله أجرها وأجر من عمل بها بعده»","رواه مسلم"],
+ k:"كل اختراع غيّر العالم بدأ بسؤال بسيط: لماذا؟ وكيف؟ ولو لم؟ والإبداع ليس موهبة خاصة بالعباقرة، بل مهارة تنمو بالتفكير والتجربة وعدم الخوف من الخطأ. فلا تستهن بفكرتك مهما بدت صغيرة، فقد تكون بداية مشروع ينفع الناس.",
+ f:["تنظم مؤسسة «موهبة» سنويًا الأولمبياد الوطني للإبداع العلمي «إبداع».","حقق طلاب المملكة جوائز عديدة في معرض «آيسف» الدولي للعلوم والهندسة.","توماس إديسون جرّب مئات المواد قبل أن ينجح في صنع مصباح عملي."],
+ w:"الخيال أهم من المعرفة، فالمعرفة محدودة والخيال يحيط بالعالم.",
+ s:["ما اسم المؤسسة السعودية التي ترعى الموهوبين؟","مؤسسة الملك عبدالعزيز ورجاله للموهبة والإبداع «موهبة»."]},
+{t:"الوقت أغلى ما نملك",
+ q:["العصر: ١ – ٣","والعصر ۝ إن الإنسان لفي خسر ۝ إلا الذين آمنوا وعملوا الصالحات وتواصوا بالحق وتواصوا بالصبر"],
+ h:["قال رسول الله ﷺ: «نعمتان مغبون فيهما كثير من الناس: الصحة والفراغ»","رواه البخاري"],
+ k:"الوقت هو الحياة، وكل دقيقة تذهب لا تعود. وكثير منا يضيع ساعات طويلة أمام الشاشات دون فائدة، ثم يشتكي من ضيق الوقت أيام الاختبارات. فلنخطط ليومنا، ونقسم وقتنا بين المذاكرة والعبادة والراحة والأسرة، فمن نظّم وقته نظّم حياته.",
+ f:["قال الإمام الشافعي إن سورة العصر لو تدبرها الناس لكفتهم.","يقضي الإنسان قرابة ثلث عمره نائمًا.","كتابة مهام اليوم في ورقة تساعد على إنجازها وتقلل التشتت."],
+ w:"الوقت كالسيف، إن لم تقطعه قطعك.",
+ s:["ما النعمتان اللتان يُغبن فيهما كثير من الناس؟","الصحة والفراغ."]},
+{t:"علماؤنا مفخرتنا",
+ q:["فاطر: ٢٨","إنما يخشى الله من عباده العلماء إن الله عزيز غفور"],
+ h:["قال رسول الله ﷺ: «إن العلماء ورثة الأنبياء»","رواه أبو داود والترمذي"],
+ k:"قدّم العلماء المسلمون للبشرية علومًا عظيمة في الطب والرياضيات والفلك والكيمياء، وما زالت أسماؤهم تُذكر في جامعات العالم. وهؤلاء لم يكونوا يملكون ما نملكه اليوم من وسائل، لكنهم امتلكوا الشغف والصبر. فلنكن امتدادًا لهم، ولنعيد لأمتنا مجدها العلمي.",
+ f:["الخوارزمي هو مؤسس علم الجبر، ومن اسمه جاءت كلمة «الخوارزمية».","كتاب «القانون في الطب» لابن سينا دُرّس في جامعات أوروبا قرونًا.","ابن الهيثم يُعد من رواد علم البصريات والمنهج التجريبي."],
+ w:"العلماء مصابيح الأمم.",
+ s:["من العالم المسلم الذي أسس علم الجبر؟","الخوارزمي."]},
+{t:"الانضباط سر التفوق",
+ q:["النساء: ١٠٣","إن الصلاة كانت على المؤمنين كتابا موقوتا"],
+ h:["سُئل رسول الله ﷺ: أي العمل أحب إلى الله؟ قال: «الصلاة على وقتها»","متفق عليه"],
+ k:"الإسلام يربينا على الانضباط، فالصلاة لها أوقات محددة، والصيام له وقت بداية ونهاية. والطالب المنضبط يحضر مبكرًا، ويلتزم بزيه، ويسلّم واجباته في موعدها. والانضباط ليس قيدًا، بل هو الطريق الأقصر للنجاح، فكل المتفوقين يشتركون في صفة واحدة: الالتزام.",
+ f:["التأخر الصباحي يُفقد الطالب جزءًا من الحصة الأولى وهي من أنشط أوقات الذهن.","العادة تتكون بالتكرار المستمر لعدة أسابيع.","الانضباط الذاتي من أقوى المؤشرات على النجاح الدراسي."],
+ w:"النجاح عادة، والانضباط أساسها.",
+ s:["ما أحب الأعمال إلى الله كما في الحديث؟","الصلاة على وقتها."]},
+{t:"فكّر قبل أن تقرر",
+ q:["آل عمران: ١٩٠","إن في خلق السماوات والأرض واختلاف الليل والنهار لآيات لأولي الألباب"],
+ h:["قال رسول الله ﷺ: «المؤمن القوي خير وأحب إلى الله من المؤمن الضعيف، وفي كل خير»","رواه مسلم"],
+ k:"دعانا القرآن في آيات كثيرة إلى التفكر والتدبر واستعمال العقل. والتفكير الناقد يعني ألا تقبل كل معلومة تسمعها، بل تسأل: ما الدليل؟ ومن المصدر؟ وهل هذا منطقي؟ والمؤمن القوي قوي في جسده وعقله وإيمانه، فلنقوّ عقولنا بالتفكير الصحيح.",
+ f:["تكررت في القرآن عبارات مثل «أفلا تعقلون» و«لعلهم يتفكرون» كثيرًا.","العقل البشري يستهلك نحو عشرين بالمئة من طاقة الجسم.","الألغاز والشطرنج من الألعاب التي تنمي مهارات التفكير."],
+ w:"العاقل من وعظته التجارب.",
+ s:["ما المقصود بأولي الألباب؟","أصحاب العقول."]},
+{t:"آداب طالب العلم",
+ q:["البقرة: ٢٦٩","يؤتي الحكمة من يشاء ومن يؤت الحكمة فقد أوتي خيرا كثيرا وما يذكر إلا أولو الألباب"],
+ h:["قال رسول الله ﷺ: «من يرد الله به خيرا يفقهه في الدين»","متفق عليه"],
+ k:"لطالب العلم آداب تميزه: احترام المعلم، والإنصات في الحصة، وعدم مقاطعة المتحدث، وحسن السؤال، ومساعدة الزملاء. وقد كان السلف يتعلمون الأدب قبل العلم. فالعلم بلا أدب كشجرة بلا ثمر، والأدب يفتح لك قلوب معلميك قبل عقولهم.",
+ f:["قال الإمام مالك لفتى من قريش: «تعلم الأدب قبل أن تتعلم العلم».","كان الإمام الشافعي يقلّب الورق بلطف بين يدي شيخه مالك هيبةً له.","حسن السؤال نصف العلم."],
+ w:"الأدب قبل العلم.",
+ s:["ماذا قال الإمام مالك لفتى من قريش؟","تعلّم الأدب قبل أن تتعلم العلم."]},
+{t:"الكتاب صديق لا يخون",
+ q:["القلم: ١","ن والقلم وما يسطرون"],
+ h:["قال رسول الله ﷺ: «قيدوا العلم بالكتاب»","رواه الحاكم"],
+ k:"أقسم الله بالقلم وما يكتب به، وفي ذلك بيان لعظمة الكتابة والعلم. والكتاب صديق لا يملّ منك، ولا يفشي سرك، ويعطيك خلاصة أعمار غيرك في ساعات. ومكتبة المدرسة كنز ينتظرك، فزرها واستعر منها، ودوّن ما تتعلمه، فالعلم صيد والكتابة قيده.",
+ f:["تُعد مكتبة الملك فهد الوطنية في الرياض من أكبر المكتبات في المملكة.","المصحف أول كتاب جُمع في الإسلام، في عهد أبي بكر الصديق رضي الله عنه.","تدوين الملاحظات بخط اليد يساعد على الفهم والتذكر."],
+ w:"العلم صيد والكتابة قيده.",
+ s:["في عهد أي خليفة جُمع القرآن لأول مرة؟","في عهد أبي بكر الصديق رضي الله عنه."]}
+]});
+</script>
+<script>
+window.RADIO = window.RADIO || [];
+RADIO.push({c:"الصحة والسلامة", e:"🩺", items:[
+{t:"غذاؤك صحتك",
+ q:["الأعراف: ٣١","يا بني آدم خذوا زينتكم عند كل مسجد وكلوا واشربوا ولا تسرفوا إنه لا يحب المسرفين"],
+ h:["قال رسول الله ﷺ: «ما ملأ آدمي وعاء شرا من بطن، بحسب ابن آدم أكلات يقمن صلبه»","رواه الترمذي"],
+ k:"الغذاء الصحي هو الوقود الذي يحتاجه جسمك وعقلك ليعمل بكفاءة. ووجبة الإفطار أهم وجبة للطالب، فهي تمنحه الطاقة والتركيز طوال اليوم الدراسي. فلنقلل من الوجبات السريعة والمشروبات الغازية، ولنكثر من الخضروات والفواكه والماء، ولنتذكر أن الاعتدال سر الصحة.",
+ f:["تخطّي وجبة الإفطار يقلل التركيز والانتباه في الحصص الصباحية.","علبة المشروب الغازي الواحدة قد تحتوي على ما يقارب ثماني ملاعق صغيرة من السكر.","التمر غني بالألياف والبوتاسيوم ومصدر سريع للطاقة."],
+ w:"المعدة بيت الداء، والحمية رأس الدواء.",
+ s:["ما أهم وجبة للطالب في يومه؟","وجبة الإفطار."]},
+{t:"جسم قوي وعقل نشيط",
+ q:["القصص: ٢٦","قالت إحداهما يا أبت استأجره إن خير من استأجرت القوي الأمين"],
+ h:["قال رسول الله ﷺ لعبد الله بن عمرو: «فإن لجسدك عليك حقا»","رواه البخاري"],
+ k:"الرياضة ليست ترفًا، بل حاجة لجسمك وعقلك. فالمشي نصف ساعة يوميًا يقوي القلب، ويحسن المزاج، ويزيد التركيز في المذاكرة. ولجسدك عليك حق أن تعتني به وتحميه من الكسل والسمنة. فاختر رياضة تحبها، واجعلها جزءًا ثابتًا من أسبوعك.",
+ f:["توصي منظمة الصحة العالمية بأن يمارس المراهقون النشاط البدني ستين دقيقة يوميًا في المتوسط.","الرياضة تفرز هرمونات تحسن المزاج وتقلل التوتر.","الجلوس الطويل أمام الشاشات من أسباب السمنة وآلام الظهر."],
+ w:"العقل السليم في الجسم السليم.",
+ s:["كم دقيقة من النشاط البدني يحتاجها المراهق يوميًا؟","ستون دقيقة في المتوسط."]},
+{t:"النظافة من الإيمان",
+ q:["البقرة: ٢٢٢","إن الله يحب التوابين ويحب المتطهرين"],
+ h:["قال رسول الله ﷺ: «الطهور شطر الإيمان»","رواه مسلم"],
+ k:"جعل الإسلام النظافة عبادة، فالوضوء خمس مرات في اليوم، والغسل يوم الجمعة، وتقليم الأظافر، كلها من سنن النظافة. وغسل اليدين بالماء والصابون من أبسط الطرق وأقواها في الوقاية من الأمراض. فلنحرص على نظافة أجسامنا وملابسنا وفصولنا، فالنظافة عنوان المسلم.",
+ f:["غسل اليدين بالماء والصابون عشرين ثانية على الأقل يزيل معظم الجراثيم.","من سنن الفطرة: قص الأظافر، ونتف الإبط، والسواك.","الغسل يوم الجمعة من السنن المؤكدة."],
+ w:"النظافة عنوان الحضارة.",
+ s:["كم ثانية يُنصح بغسل اليدين؟","عشرين ثانية على الأقل."]},
+{t:"نم مبكرًا تنجح",
+ q:["النبأ: ٩ – ١١","وجعلنا نومكم سباتا ۝ وجعلنا الليل لباسا ۝ وجعلنا النهار معاشا"],
+ h:["كان رسول الله ﷺ «يكره النوم قبل العشاء والحديث بعدها»","متفق عليه"],
+ k:"السهر أكبر أعداء الطالب، فهو يسرق تركيزه في الصباح ويضعف ذاكرته. وأثناء النوم يرتب الدماغ المعلومات التي تعلمها خلال اليوم ويثبتها. فمن أراد التفوق فلينم مبكرًا، وليبتعد عن الجوال قبل النوم، فالليل جُعل سكنًا والنهار جُعل معاشًا.",
+ f:["يحتاج المراهق من ثماني إلى عشر ساعات من النوم يوميًا.","الضوء الأزرق المنبعث من الشاشات يؤخر النوم.","الدماغ يثبّت المعلومات في الذاكرة أثناء النوم."],
+ w:"نوم الليل راحة، وسهره خسارة.",
+ s:["كم ساعة نوم يحتاجها المراهق؟","من ثماني إلى عشر ساعات."]},
+{t:"لا للتدخين",
+ q:["الأعراف: ١٥٧","ويحل لهم الطيبات ويحرم عليهم الخبائث"],
+ h:["قال رسول الله ﷺ: «إن الله طيب لا يقبل إلا طيبا»","رواه مسلم"],
+ k:"التدخين بكل أنواعه، سواء السجائر أو الشيشة أو السجائر الإلكترونية، خبيث يضر الجسم والمال. وكثير من المدخنين بدأوا بسيجارة واحدة من باب التجربة أو مجاملة صديق، ثم أصبحوا أسرى لها سنوات. فكن قويًا، وقل «لا» من أول مرة، واختر أصدقاء يحافظون على صحتك.",
+ f:["يحتوي دخان التبغ على آلاف المواد الكيميائية، كثير منها ضار ومسبب للسرطان.","التدخين من أكبر أسباب أمراض القلب وسرطان الرئة.","توجد في المملكة عيادات لمكافحة التدخين تقدم خدماتها مجانًا."],
+ w:"قل «لا» من أول مرة، توفّر على نفسك ألف ندم.",
+ s:["ما المادة التي تسبب الإدمان في التبغ؟","النيكوتين."]},
+{t:"الماء سر الحياة",
+ q:["الأنبياء: ٣٠","أولم ير الذين كفروا أن السماوات والأرض كانتا رتقا ففتقناهما وجعلنا من الماء كل شيء حي أفلا يؤمنون"],
+ h:["قال رسول الله ﷺ: «إذا شرب أحدكم فلا يتنفس في الإناء»","رواه البخاري"],
+ k:"الماء يشكل معظم وزن الجسم، وكل خلية فيه تحتاج إليه. وقلة شرب الماء تسبب الصداع والتعب وضعف التركيز، خاصة في الأيام الحارة. فاحرص أن تكون معك قارورة ماء في المدرسة، واشرب على فترات، واتبع آداب الشرب التي علمنا إياها النبي ﷺ.",
+ f:["يشكل الماء نحو ستين بالمئة من وزن جسم الإنسان البالغ.","من آداب الشرب: التسمية، والشرب جالسًا، والتنفس خارج الإناء.","الشعور بالعطش علامة على أن الجسم بدأ يفقد حاجته من الماء."],
+ w:"اشرب قبل أن تعطش.",
+ s:["كم يشكل الماء من وزن جسم الإنسان تقريبًا؟","نحو ستين بالمئة."]},
+{t:"ابتسامة صحية",
+ q:["البقرة: ١٧٢","يا أيها الذين آمنوا كلوا من طيبات ما رزقناكم واشكروا لله إن كنتم إياه تعبدون"],
+ h:["قال رسول الله ﷺ: «لولا أن أشق على أمتي لأمرتهم بالسواك عند كل صلاة»","متفق عليه"],
+ k:"الأسنان نعمة لا نشعر بقيمتها إلا عند الألم. والعناية بها سهلة: تفريشها مرتين يوميًا، واستخدام السواك، والتقليل من الحلويات والمشروبات السكرية، وزيارة طبيب الأسنان بانتظام. وقد سبق الإسلام الطب الحديث في الحث على نظافة الفم بالسواك.",
+ f:["مينا الأسنان أقسى مادة في جسم الإنسان.","يُنصح بتفريش الأسنان مرتين يوميًا لمدة دقيقتين.","السواك يُستخرج غالبًا من شجرة الأراك."],
+ w:"ابتسامتك تبدأ من نظافة أسنانك.",
+ s:["ما أقسى مادة في جسم الإنسان؟","مينا الأسنان."]},
+{t:"صحتك النفسية تهمنا",
+ q:["يوسف: ٨٧","ولا تيأسوا من روح الله إنه لا ييأس من روح الله إلا القوم الكافرون"],
+ h:["قال رسول الله ﷺ: «ما يصيب المسلم من نصب ولا وصب ولا هم ولا حزن ولا أذى ولا غم، حتى الشوكة يشاكها، إلا كفر الله بها من خطاياه»","متفق عليه"],
+ k:"كما يمرض الجسد، قد تتعب النفس أحيانًا بالقلق أو الحزن أو الضغط. وهذا أمر طبيعي لا عيب فيه. والمهم ألا نكتم مشاعرنا، بل نتحدث مع من نثق به: والدينا، أو معلمنا، أو الموجه الطلابي. وتذكر أن بعد كل ضيق فرجًا، وأن الله قريب ممن يدعوه.",
+ f:["الموجه الطلابي في المدرسة موجود لمساعدتك في أي مشكلة دراسية أو نفسية.","ممارسة الرياضة والنوم الجيد من أفضل وسائل تخفيف التوتر.","الحديث عن المشاعر مع شخص موثوق يخفف الضغط النفسي."],
+ w:"لا بأس أن تتعب، المهم ألا تستسلم.",
+ s:["من الشخص الذي يمكنك اللجوء إليه في المدرسة عند مواجهة مشكلة؟","الموجه الطلابي."]},
+{t:"الوقاية خير من العلاج",
+ q:["البقرة: ١٩٥","وأنفقوا في سبيل الله ولا تلقوا بأيديكم إلى التهلكة وأحسنوا إن الله يحب المحسنين"],
+ h:["قال رسول الله ﷺ: «إذا سمعتم بالطاعون بأرض فلا تدخلوها، وإذا وقع بأرض وأنتم بها فلا تخرجوا منها»","متفق عليه"],
+ k:"سبق الإسلام العالم في وضع قواعد الحجر الصحي قبل أكثر من أربعة عشر قرنًا. والوقاية من الأمراض المعدية تبدأ بخطوات بسيطة: غسل اليدين، وتغطية الفم عند العطاس، والبقاء في البيت عند المرض حتى لا نعدي غيرنا، وأخذ التطعيمات في وقتها.",
+ f:["حديث الطاعون يُعد أصلًا في فكرة الحجر الصحي.","العطاس في المرفق أو المنديل يقلل انتشار العدوى.","اللقاحات من أعظم الاكتشافات الطبية التي أنقذت ملايين الأرواح."],
+ w:"درهم وقاية خير من قنطار علاج.",
+ s:["ماذا نفعل عند العطاس لتقليل العدوى؟","نغطي الفم والأنف بمنديل أو بالمرفق."]},
+{t:"أنقذ حياة",
+ q:["المائدة: ٣٢","ومن أحياها فكأنما أحيا الناس جميعا"],
+ h:["قال رسول الله ﷺ: «من نفس عن مؤمن كربة من كرب الدنيا نفس الله عنه كربة من كرب يوم القيامة»","رواه مسلم"],
+ k:"قد تمر بموقف يحتاج فيه شخص إلى مساعدة عاجلة: حرق، أو جرح، أو اختناق، أو إغماء. ومعرفة الإسعافات الأولية قد تنقذ حياة قبل وصول الإسعاف. فتعلّمها، واحفظ أرقام الطوارئ، وتذكر أن أول خطوة دائمًا هي الهدوء وطلب المساعدة.",
+ f:["رقم الهلال الأحمر السعودي للإسعاف هو ٩٩٧.","يُبرَّد الحرق بماء جارٍ فاتر لعدة دقائق، ولا يُوضع عليه معجون أسنان." w:"معلومة صغيرة قد تنقذ حياة كبيرة.",
+ s:["ما رقم الهلال الأحمر السعودي؟","٩٩٧."]}
+]});
+</script>
+<script>
+window.RADIO = window.RADIO || [];
+RADIO.push({c:"البيئة والطبيعة", e:"🌿", items:[
+{t:"بيئتنا أمانة",
+ q:["الروم: ٤١","ظهر الفساد في البر والبحر بما كسبت أيدي الناس ليذيقهم بعض الذي عملوا لعلهم يرجعون"],
+ h:["قال رسول الله ﷺ: «إن قامت الساعة وفي يد أحدكم فسيلة، فإن استطاع ألا يقوم حتى يغرسها فليغرسها»","رواه أحمد"],
+ k:"الأرض التي نعيش عليها أمانة استخلفنا الله فيها، وسنسلمها لمن بعدنا. والتلوث والإسراف وقطع الأشجار كلها من الفساد الذي حذرنا الله منه. والمحافظة على البيئة تبدأ من تصرفات صغيرة: لا ترمِ المخلفات، ولا تسرف في الماء، وازرع شجرة إن استطعت.",
+ f:["يوافق اليوم العالمي للبيئة الخامس من يونيو كل عام.","الكيس البلاستيكي قد يحتاج مئات السنين ليتحلل.","الشجرة الواحدة تنتج الأكسجين وتمتص ثاني أكسيد الكربون."],
+ w:"لم نرث الأرض من آبائنا، بل استعرناها من أبنائنا.",
+ s:["متى يوافق اليوم العالمي للبيئة؟","الخامس من يونيو."]},
+{t:"قطرة ماء",
+ q:["الواقعة: ٦٨ – ٧٠","أفرأيتم الماء الذي تشربون ۝ أأنتم أنزلتموه من المزن أم نحن المنزلون ۝ لو نشاء جعلناه أجاجا فلولا تشكرون"],
+ h:["كان رسول الله ﷺ «يتوضأ بالمد، ويغتسل بالصاع إلى خمسة أمداد»","متفق عليه"],
+ k:"بلادنا من أقل دول العالم في مصادر المياه الطبيعية، ومعظم مياه الشرب فيها تأتي من تحلية مياه البحر بتكلفة عالية. ومع ذلك نرى من يترك الصنبور مفتوحًا وهو يفرش أسنانه. والنبي ﷺ كان يتوضأ بالمد وهو قليل جدًا. فلنقتصد في الماء، فكل قطرة لها قيمة.",
+ f:["المملكة العربية السعودية من أكبر منتجي المياه المحلاة في العالم.","المُدّ ملء كفّي الرجل المعتدل، وهو مقدار قليل من الماء.","إغلاق الصنبور أثناء تفريش الأسنان يوفر لترات كثيرة يوميًا."],
+ w:"لا تسرف ولو كنت على نهر جارٍ.",
+ s:["من أين تأتي معظم مياه الشرب في المملكة؟","من تحلية مياه البحر."]},
+{t:"السعودية الخضراء",
+ q:["الأنعام: ٩٩","وهو الذي أنزل من السماء ماء فأخرجنا به نبات كل شيء فأخرجنا منه خضرا نخرج منه حبا متراكبا"],
+ h:["قال رسول الله ﷺ: «ما من مسلم يغرس غرسا أو يزرع زرعا فيأكل منه طير أو إنسان أو بهيمة إلا كان له به صدقة»","متفق عليه"],
+ k:"أطلقت المملكة مبادرة السعودية الخضراء لزراعة مليارات الأشجار، ومواجهة التصحر، وتحسين جودة الحياة. والشجرة التي تزرعها اليوم صدقة جارية لك، يستظل بها الناس ويأكل منها الطير بعد سنين. فلنشارك في حملات التشجير، ولنحافظ على النباتات في مدرستنا وحيّنا.",
+ f:["تهدف مبادرة السعودية الخضراء إلى زراعة عشرة مليارات شجرة داخل المملكة.","أُعلنت مبادرة السعودية الخضراء عام ٢٠٢١م.","الأشجار تخفض درجة حرارة المكان المحيط بها."],
+ w:"ازرع شجرة، تحصد ظلًا وأجرًا.",
+ s:["كم شجرة تهدف مبادرة السعودية الخضراء إلى زراعتها داخل المملكة؟","عشرة مليارات شجرة."]},
+{t:"مدرستي نظيفة",
+ q:["التوبة: ١٠٨","فيه رجال يحبون أن يتطهروا والله يحب المطهرين"],
+ h:["قال رسول الله ﷺ: «وتميط الأذى عن الطريق صدقة»","رواه البخاري"],
+ k:"ساحة المدرسة وفصولها بيتنا الثاني، ونظافتها مسؤوليتنا جميعًا لا مسؤولية العامل وحده. وإماطة الأذى عن الطريق صدقة، فكيف برفع ورقة ملقاة في فصلك؟ فلنضع المخلفات في أماكنها، ولنترك المكان أنظف مما وجدناه، وليكن شعارنا: مدرستي نظيفة بأيدينا.",
+ f:["إماطة الأذى عن الطريق أدنى شعب الإيمان كما في صحيح مسلم.","رمي النفايات في الشوارع والأماكن العامة مخالفة يعاقب عليها النظام في المملكة.","البيئة النظيفة تزيد التركيز والراحة النفسية."],
+ w:"اترك المكان أنظف مما وجدته.",
+ s:["ما أدنى شعب الإيمان؟","إماطة الأذى عن الطريق."]},
+{t:"الرفق بالحيوان",
+ q:["الأنعام: ٣٨","وما من دابة في الأرض ولا طائر يطير بجناحيه إلا أمم أمثالكم ما فرطنا في الكتاب من شيء ثم إلى ربهم يحشرون"],
+ h:["قال رسول الله ﷺ: «في كل كبد رطبة أجر»","متفق عليه"],
+ k:"غفر الله لرجل لأنه سقى كلبًا عطشانًا، ودخلت امرأة النار في هرة حبستها فلم تطعمها. فالرفق بالحيوان عبادة، وإيذاؤه ذنب. فلا تؤذِ قطة في الشارع، ولا تعبث بأعشاش الطيور، وضع ماءً للطيور في أيام الحر، فلك في كل كبد رطبة أجر.",
+ f:["قصة الرجل الذي سقى الكلب فغفر الله له رواها البخاري ومسلم.","تحمي المملكة الحيوانات المهددة بالانقراض في محميات طبيعية، مثل المها العربي.","المها العربي من الحيوانات التي أُعيد توطينها في المملكة بعد أن كادت تنقرض."],
+ w:"من لا يرحم الحيوان، يصعب أن يرحم الإنسان.",
+ s:["ما الحيوان الذي غفر الله لرجل لأنه سقاه؟","كلب عطشان."]},
+{t:"أطفئ ما لا تحتاجه",
+ q:["الإسراء: ٢٧","إن المبذرين كانوا إخوان الشياطين وكان الشيطان لربه كفورا"],
+ h:["قال رسول الله ﷺ: «كلوا واشربوا والبسوا وتصدقوا في غير إسراف ولا مخيلة»","رواه النسائي"],
+ k:"المكيف يعمل والنافذة مفتوحة، والأنوار مضاءة في فصل فارغ، والشاحن موصول بلا جوال. صور صغيرة من الإسراف تتكرر كل يوم، لكنها تكلف الكثير. وترشيد الكهرباء لا يعني الحرمان، بل يعني الاستخدام الذكي. فلنطفئ كل جهاز لا نحتاجه، ولنعلّم أهلنا ذلك.",
+ f:["تشغيل المكيف على درجة ٢٤ مئوية يوفر في الكهرباء مقارنة بالدرجات المنخفضة جدًا.","المصابيح الموفرة «LED» تستهلك طاقة أقل بكثير من المصابيح التقليدية.","يُعد قطاع التكييف من أكبر مستهلكي الكهرباء في المملكة صيفًا."],
+ w:"الترشيد ليس بخلًا، بل وعي.",
+ s:["ما درجة الحرارة المناسبة للمكيف لترشيد الكهرباء؟","٢٤ درجة مئوية تقريبًا."]},
+{t:"أعد التدوير",
+ q:["الرحمن: ١٠ – ١١","والأرض وضعها للأنام ۝ فيها فاكهة والنخل ذات الأكمام"],
+ h:["قال رسول الله ﷺ: «إن الدنيا حلوة خضرة، وإن الله مستخلفكم فيها فينظر كيف تعملون»","رواه مسلم"],
+ k:"كثير مما نرميه في النفايات يمكن أن يعود إلى الحياة: الورق والبلاستيك والعلب المعدنية والزجاج. وإعادة التدوير توفر الموارد وتقلل التلوث. والقاعدة الذهبية ثلاث كلمات: قلّل، وأعد الاستخدام، وأعد التدوير. فلنبدأ بفصل النفايات في بيوتنا ومدرستنا.",
+ f:["علب الألمنيوم يمكن إعادة تدويرها مرات كثيرة دون أن تفقد جودتها.","إعادة تدوير الورق تقلل قطع الأشجار.","القاعدة الشهيرة في البيئة: قلّل، أعد الاستخدام، أعد التدوير."],
+ w:"النفايات في المكان الخطأ تلوث، وفي المكان الصحيح ثروة.",
+ s:["ما الكلمات الثلاث في القاعدة الذهبية للبيئة؟","قلّل، وأعد الاستخدام، وأعد التدوير."]},
+{t:"الغيث رحمة",
+ q:["المؤمنون: ١٨","وأنزلنا من السماء ماء بقدر فأسكناه في الأرض وإنا على ذهاب به لقادرون"],
+ h:["دعا رسول الله ﷺ في الاستسقاء فقال: «اللهم أغثنا، اللهم أغثنا، اللهم أغثنا»","رواه البخاري"],
+ k:"المطر رحمة من الله، به تحيا الأرض وتمتلئ الآبار وتخضرّ الصحراء. ومن السنة عند نزول المطر أن نقول: «اللهم صيبًا نافعًا». ومع فرحتنا بالمطر يجب أن نحذر من السيول ومجاري الأودية، ولا نغامر بعبورها، ونتبع تعليمات الدفاع المدني حفاظًا على أرواحنا.",
+ f:["من السنة عند نزول المطر قول: «اللهم صيبًا نافعًا»، رواه البخاري.","صلاة الاستسقاء سنة عند تأخر نزول المطر.","عبور الأودية أثناء جريان السيول من أخطر أسباب الغرق."],
+ w:"المطر نعمة، والتهور فيه نقمة.",
+ s:["ماذا نقول عند نزول المطر؟","اللهم صيبًا نافعًا."]},
+{t:"كنوز البحار",
+ q:["النحل: ١٤","وهو الذي سخر البحر لتأكلوا منه لحما طريا وتستخرجوا منه حلية تلبسونها"],
+ h:["قال رسول الله ﷺ عن البحر: «هو الطهور ماؤه، الحل ميتته»","رواه أبو داود والترمذي"],
+ k:"تطل المملكة على البحر الأحمر غربًا والخليج العربي شرقًا، وفيهما شعاب مرجانية وكائنات بحرية رائعة. والبحار مصدر للغذاء والماء المحلّى والتجارة. لكنها تتعرض للتلوث بالبلاستيك والمخلفات. فإذا زرت الشاطئ فلا تترك خلفك إلا أثر قدميك.",
+ f:["تطل المملكة على البحر الأحمر والخليج العربي.","تغطي المحيطات والبحار نحو سبعين بالمئة من سطح الأرض.","الشعاب المرجانية في البحر الأحمر من أجمل الشعاب في العالم."],
+ w:"لا تترك على الشاطئ إلا أثر قدميك.",
+ s:["كم تغطي البحار والمحيطات من سطح الأرض تقريبًا؟","نحو سبعين بالمئة."]},
+{t:"النخلة رمز العطاء",
+ q:["مريم: ٢٥","وهزي إليك بجذع النخلة تساقط عليك رطبا جنيا"],
+ h:["قال رسول الله ﷺ: «إن من الشجر شجرة لا يسقط ورقها، وإنها مثل المسلم» ثم قال: «هي النخلة»","متفق عليه"],
+ k:"النخلة شجرة مباركة شبّهها النبي ﷺ بالمسلم، فهي نافعة في كل أجزائها: ثمرها غذاء، وسعفها ظل، وجذعها بناء. وهي تصبر على العطش والحر وتعطي بلا توقف. وقد اختارتها المملكة في شعارها مع السيفين، لتكون رمزًا للنماء والعطاء. فلنكن مثل النخلة، نافعين أينما كنا.",
+ f:["تُعد المملكة من أكبر الدول المنتجة للتمور في العالم.","شعار المملكة نخلة يتقاطع تحتها سيفان.","يوجد في المملكة أكثر من ثلاثين مليون نخلة."],
+ w:"كن كالنخلة، يرميها الناس بالحجر فترميهم بالثمر.",
+ s:["ما الشجرة التي شبّهها النبي ﷺ بالمسلم؟","النخلة."]}
+]});
+</script>
+<script>
+window.RADIO = window.RADIO || [];
+RADIO.push({c:"المناسبات", e:"🎉", items:[
+{t:"عام دراسي جديد",
+ q:["الإسراء: ٨٠","وقل رب أدخلني مدخل صدق وأخرجني مخرج صدق واجعل لي من لدنك سلطانا نصيرا"],
+ h:["قال رسول الله ﷺ: «اللهم بارك لأمتي في بكورها»","رواه أبو داود والترمذي"],
+ k:"أهلًا بكم في عام دراسي جديد، صفحة بيضاء نكتب فيها ما نريد. فمن كان مقصرًا في العام الماضي فهذه فرصته ليبدأ من جديد، ومن كان متفوقًا فليحافظ على تفوقه. ابدأ عامك بنية صالحة، وخطة واضحة، وهمة عالية، وتذكر أن البداية القوية نصف النجاح.",
+ f:["البركة في البكور، والذهن في الصباح أكثر صفاءً واستعدادًا للتعلم.","كتابة الأهداف على ورقة تزيد احتمال تحقيقها.","تنظيم الأدوات والجدول من الأسبوع الأول يوفر الكثير من الجهد لاحقًا."],
+ w:"البداية القوية نصف النجاح.",
+ s:["ما الدعاء الذي دعا به النبي ﷺ لأمته في الصباح؟","اللهم بارك لأمتي في بكورها."]},
+{t:"اليوم الوطني",
+ q:["الأنفال: ٢٦","واذكروا إذ أنتم قليل مستضعفون في الأرض تخافون أن يتخطفكم الناس فآواكم وأيدكم بنصره ورزقكم من الطيبات لعلكم تشكرون"],
+ h:["قال رسول الله ﷺ عن مكة: «ما أطيبك من بلد وأحبك إلي، ولولا أن قومي أخرجوني منك ما سكنت غيرك»","رواه الترمذي"],
+ k:"في الثالث والعشرين من سبتمبر نحتفي بذكرى توحيد هذه البلاد المباركة على يد الملك عبدالعزيز رحمه الله. ونتذكر كيف كانت هذه الأرض متفرقة يسودها الخوف، فأصبحت بفضل الله دولة موحدة آمنة مزدهرة. واحتفالنا الحقيقي يكون بالعمل والإخلاص والمحافظة على مكتسبات الوطن.",
+ f:["يوافق اليوم الوطني السعودي الثالث والعشرين من سبتمبر كل عام.","كان اسم البلاد قبل التوحيد: مملكة الحجاز ونجد وملحقاتها.","أصبح اليوم الوطني إجازة رسمية في المملكة منذ عام ٢٠٠٥م."],
+ w:"الوطن ليس مكانًا نعيش فيه، بل مكانًا يعيش فينا.",
+ s:["ما الاسم الذي كانت تحمله البلاد قبل إعلان المملكة العربية السعودية؟","مملكة الحجاز ونجد وملحقاتها."]},
+{t:"يوم التأسيس",
+ q:["إبراهيم: ٧","وإذ تأذن ربكم لئن شكرتم لأزيدنكم ولئن كفرتم إن عذابي لشديد"],
+ h:["قال رسول الله ﷺ: «خير الناس أنفعهم للناس»","رواه الطبراني"],
+ k:"في الثاني والعشرين من فبراير نستذكر تأسيس الدولة السعودية الأولى عام ١٧٢٧م على يد الإمام محمد بن سعود في الدرعية. ثلاثة قرون من التاريخ والمجد، بدأت من الدرعية وامتدت حتى صارت المملكة التي نفخر بها اليوم. فلنعتز بجذورنا، ولنحمل إرث أجدادنا بأمانة.",
+ f:["يوافق يوم التأسيس الثاني والعشرين من فبراير من كل عام.","تأسست الدولة السعودية الأولى عام ١٧٢٧م على يد الإمام محمد بن سعود.","كانت الدرعية عاصمة الدولة السعودية الأولى، وحي الطريف فيها مسجل في قائمة التراث العالمي لليونسكو."],
+ w:"من لا ماضي له، لا حاضر له.",
+ s:["من مؤسس الدولة السعودية الأولى؟","الإمام محمد بن سعود."]},
+{t:"يوم العلم",
+ q:["الإسراء: ٨١","وقل جاء الحق وزهق الباطل إن الباطل كان زهوقا"],
+ h:["قال رسول الله ﷺ: «أفضل الذكر لا إله إلا الله»","رواه الترمذي"],
+ k:"في الحادي عشر من مارس نحتفي بيوم العلم، رمز عزنا وهويتنا. علمنا الأخضر يحمل أعظم كلمة: لا إله إلا الله محمد رسول الله، وتحتها سيف يرمز للقوة والعدل. ولأنه يحمل كلمة التوحيد فهو لا يُنكّس أبدًا. فلنحترم علمنا، ونرفعه عاليًا بأخلاقنا وإنجازاتنا.",
+ f:["يوافق يوم العلم السعودي الحادي عشر من مارس من كل عام.","العلم السعودي لا يُنكّس في المناسبات الحزينة لأنه يحمل كلمة التوحيد.","يُصنع العلم السعودي من وجهين حتى تُقرأ الشهادة صحيحة من الجهتين."],
+ w:"علمنا عالٍ، لأنه يحمل أعظم كلمة.",
+ s:["لماذا لا يُنكّس العلم السعودي؟","لأنه يحمل كلمة التوحيد."]},
+{t:"لغة الضاد",
+ q:["يوسف: ٢","إنا أنزلناه قرآنا عربيا لعلكم تعقلون"],
+ h:["قال رسول الله ﷺ: «إن من البيان لسحرا»","رواه البخاري"],
+ k:"اختار الله اللغة العربية لتكون لغة كتابه الكريم، فحفظها بحفظه. وهي لغة غنية بمفرداتها، جميلة ببيانها، يتحدث بها مئات الملايين. وفي الثامن عشر من ديسمبر يحتفي العالم بها. فلنعتز بلغتنا، ولنتحدث بها بفصاحة، ولا نستبدلها بكلمات أجنبية بلا حاجة.",
+ f:["يوافق اليوم العالمي للغة العربية الثامن عشر من ديسمبر.","اللغة العربية إحدى اللغات الرسمية الست في الأمم المتحدة.","تُسمى العربية «لغة الضاد» لأن حرف الضاد يُعد من خصائصها."],
+ w:"لغتك هويتك، فاعتز بها.",
+ s:["لماذا تُسمى اللغة العربية لغة الضاد؟","لأن حرف الضاد يُعد من خصائصها."]},
+{t:"أهلًا رمضان",
+ q:["البقرة: ١٨٣","يا أيها الذين آمنوا كتب عليكم الصيام كما كتب على الذين من قبلكم لعلكم تتقون"],
+ h:["قال رسول الله ﷺ: «من صام رمضان إيمانا واحتسابا غفر له ما تقدم من ذنبه»","متفق عليه"],
+ k:"أقبل شهر الخير والرحمة، شهر القرآن والصيام والقيام. فرصة لنغير عاداتنا، ونقترب من الله، ونصل أرحامنا، ونتصدق على المحتاجين. فلنستقبله بالتوبة والعزيمة، ولنجعل لنا فيه خطة: ختمة للقرآن، ومحافظة على التراويح، وعطاء للآخرين، وحفظ للوقت من الضياع.",
+ f:["نزل القرآن الكريم في شهر رمضان في ليلة القدر.","ليلة القدر خير من ألف شهر كما في سورة القدر.","وقعت غزوة بدر الكبرى في السابع عشر من رمضان في السنة الثانية للهجرة."],
+ w:"رمضان فرصة، والفرص لا تنتظر.",
+ s:["في أي شهر وقعت غزوة بدر الكبرى؟","في شهر رمضان من السنة الثانية للهجرة."]},
+{t:"لبيك اللهم لبيك",
+ q:["الحج: ٢٧","وأذن في الناس بالحج يأتوك رجالا وعلى كل ضامر يأتين من كل فج عميق"],
+ h:["قال رسول الله ﷺ: «ما من أيام العمل الصالح فيها أحب إلى الله من هذه الأيام» يعني أيام العشر","رواه البخاري"],
+ k:"تقبل علينا عشر ذي الحجة، أفضل أيام الدنيا، ويتوافد ملايين الحجاج إلى مكة من كل أنحاء العالم ملبين نداء إبراهيم عليه السلام. ومن لم يحج يستطيع أن يغتنم هذه الأيام بالذكر والصيام والصدقة. ويوم عرفة يوم عظيم، صيامه يكفر سنتين.",
+ f:["الحج هو الركن الخامس من أركان الإسلام.","صيام يوم عرفة يكفر السنة الماضية والسنة الباقية كما في صحيح مسلم.","يوم عرفة هو اليوم التاسع من ذي الحجة."],
+ w:"اغتنم مواسم الخير قبل أن ترحل.",
+ s:["كم سنة يكفّر صيام يوم عرفة؟","سنتين: السنة الماضية والسنة الباقية."]},
+{t:"اليوم العالمي للصحة",
+ q:["الشعراء: ٧٨ – ٨٠","الذي خلقني فهو يهدين ۝ والذي هو يطعمني ويسقين ۝ وإذا مرضت فهو يشفين"],
+ h:["قال رسول الله ﷺ: «ما أنزل الله داء إلا أنزل له شفاء»","رواه البخاري"],
+ k:"في السابع من أبريل يحتفي العالم بيوم الصحة، ليذكّر الناس بأن الصحة تاج على رؤوس الأصحاء. والمحافظة على الصحة مسؤولية فردية: غذاء متوازن، ونوم كافٍ، وحركة يومية، وابتعاد عن العادات الضارة. وإذا مرضنا أخذنا بالأسباب وتداوينا، وتوكلنا على الله الشافي.",
+ f:["يوافق اليوم العالمي للصحة السابع من أبريل، ذكرى تأسيس منظمة الصحة العالمية عام ١٩٤٨م.","الرقم ٩٣٧ هو رقم مركز الاتصال الموحد لوزارة الصحة في المملكة.","التداوي من الأخذ بالأسباب الذي أمر به الإسلام."],
+ w:"الصحة تاج على رؤوس الأصحاء لا يراه إلا المرضى.",
+ s:["ما رقم مركز الاتصال الموحد لوزارة الصحة؟","٩٣٧."]},
+{t:"شكرًا معلمي",
+ q:["المجادلة: ١١","يرفع الله الذين آمنوا منكم والذين أوتوا العلم درجات والله بما تعملون خبير"],
+ h:["قال رسول الله ﷺ: «إن الله وملائكته وأهل السماوات والأرض حتى النملة في جحرها وحتى الحوت ليصلون على معلم الناس الخير»","رواه الترمذي"],
+ k:"المعلم هو من يصنع الطبيب والمهندس والطيار، وهو من يضيء العقول ويهذب النفوس. يتعب ليرانا ناجحين، ويفرح بنجاحنا كأنه نجاحه. وفي الخامس من أكتوبر يحتفي العالم بالمعلم، لكن شكرنا له يجب أن يكون كل يوم: باحترامه، والإنصات له، والدعاء له بظهر الغيب.",
+ f:["يوافق اليوم العالمي للمعلم الخامس من أكتوبر من كل عام.","قال أحمد شوقي: «قم للمعلم وفّه التبجيلا… كاد المعلم أن يكون رسولا».","قال النبي ﷺ: «إن الله لم يبعثني معنتًا ولا متعنتًا، ولكن بعثني معلمًا ميسرًا»، رواه مسلم."],
+ w:"من علّمني حرفًا، صرت له شاكرًا.",
+ s:["متى يوافق اليوم العالمي للمعلم؟","الخامس من أكتوبر."]},
+{t:"ختامها مسك",
+ q:["الشرح: ٧ – ٨","فإذا فرغت فانصب ۝ وإلى ربك فارغب"],
+ h:["قال رسول الله ﷺ: «أحب الأعمال إلى الله أدومها وإن قل»","متفق عليه"],
+ k:"ها نحن في ختام عام دراسي حافل بالجد والعطاء. نشكر الله على ما وفقنا إليه، ونشكر معلمينا على صبرهم وجهدهم. ومن اجتهد فليحمد الله، ومن قصّر فليستعد لبداية أقوى. وفي الإجازة لا تترك عقلك يتوقف، بل اقرأ وتعلم مهارة جديدة، وكن بارًا بوالديك.",
+ f:["الإجازة الصيفية فرصة لتعلم مهارة جديدة كالسباحة أو البرمجة أو لغة أجنبية.","الانقطاع التام عن القراءة طوال الصيف يُضعف بعض المهارات المكتسبة.","العمل التطوعي في الإجازة يبني الشخصية ويوسع المعارف."],
+ w:"النهايات الجميلة بدايات لأحلام أجمل.",
+ s:["ما أحب الأعمال إلى الله كما في الحديث؟","أدومها وإن قل."]}
+]});
+</script>
+<script>
+window.RADIO = window.RADIO || [];
+RADIO.push({c:"التقنية والعالم الرقمي", e:"💻", items:[
+{t:"أمانك على الإنترنت",
+ q:["الإسراء: ٣٦","ولا تقف ما ليس لك به علم إن السمع والبصر والفؤاد كل أولئك كان عنه مسؤولا"],
+ h:["قال رسول الله ﷺ: «من حسن إسلام المرء تركه ما لا يعنيه»","رواه الترمذي"],
+ k:"الإنترنت عالم واسع فيه الخير والشر، وفيه من يحاول خداعك أو سرقة بياناتك. فلا تشارك كلمة المرور مع أحد، ولا تفتح روابط مجهولة، ولا تتحدث مع غرباء يطلبون صورك أو معلوماتك. وتذكر أن كل ما تنشره قد يبقى للأبد، فلا تنشر ما تندم عليه.",
+ f:["كلمة المرور القوية تجمع بين الحروف الكبيرة والصغيرة والأرقام والرموز.","المصادقة الثنائية تضيف حماية لحسابك حتى لو عُرفت كلمة المرور.","المحتالون يستخدمون رسائل تبدو رسمية لسرقة البيانات، وهذا ما يُسمى «التصيّد الاحتيالي»."],
+ w:"ما يُنشر على الإنترنت لا يُمحى.",
+ s:["ما اسم الطريقة التي يستخدمها المحتالون برسائل مزيفة لسرقة البيانات؟","التصيّد الاحتيالي."]},
+{t:"تبيّنوا",
+ q:["الحجرات: ٦","يا أيها الذين آمنوا إن جاءكم فاسق بنبإ فتبينوا أن تصيبوا قوما بجهالة فتصبحوا على ما فعلتم نادمين"],
+ h:["قال رسول الله ﷺ: «كفى بالمرء كذبا أن يحدث بكل ما سمع»","رواه مسلم"],
+ k:"كم من رسالة وصلتنا في مجموعات الواتساب فأعدنا إرسالها دون تحقق، ثم تبين أنها كاذبة! والشائعة قد تضر شخصًا بريئًا، أو تنشر الخوف بين الناس، أو تمس أمن الوطن. فقبل أن تضغط زر الإرسال اسأل نفسك: ما مصدر هذا الخبر؟ وهل هو صحيح؟ وهل في نشره فائدة؟",
+ f:["الأخبار الكاذبة تنتشر على مواقع التواصل أسرع من الأخبار الصحيحة كما تشير دراسات عديدة.","نشر الشائعات قد يعرض صاحبه للعقوبة وفق نظام مكافحة الجرائم المعلوماتية في المملكة.","الجهات الرسمية وحساباتها الموثقة هي المصدر الصحيح للأخبار."],
+ w:"ليس كل ما يُعرف يُقال، ولا كل ما يُقال يُصدّق.",
+ s:["ما الخطوة التي أمرنا الله بها عند سماع الأخبار؟","التبيّن والتحقق."]},
+{t:"أنت أم الشاشة؟",
+ q:["المؤمنون: ١١٥","أفحسبتم أنما خلقناكم عبثا وأنكم إلينا لا ترجعون"],
+ h:["قال رسول الله ﷺ: «لا تزول قدما عبد يوم القيامة حتى يسأل عن عمره فيما أفناه، وعن علمه فيم فعل، وعن ماله من أين اكتسبه وفيم أنفقه، وعن جسمه فيم أبلاه»","رواه الترمذي"],
+ k:"هل جربت أن تحسب كم ساعة تقضيها على الجوال يوميًا؟ قد تتفاجأ بالرقم. فالتطبيقات مصممة لتبقيك أطول وقت ممكن. والإدمان الإلكتروني يسرق النوم والتركيز والعلاقات الأسرية. فكن أنت المتحكم في جهازك، لا أن يتحكم هو فيك، وحدد لنفسك وقتًا للاستخدام.",
+ f:["معظم الجوالات تحتوي على خاصية تعرض مدة استخدام الجهاز يوميًا.","إبعاد الجوال عن غرفة النوم يحسن جودة النوم.","الإشعارات المتكررة تقطع التركيز وتحتاج دقائق للعودة إليه."],
+ w:"اجعل التقنية خادمًا لك، لا سيدًا عليك.",
+ s:["عن أي أربعة أشياء يُسأل العبد يوم القيامة؟","عن عمره، وعلمه، وماله، وجسمه."]},
+{t:"لا للتنمر",
+ q:["الحجرات: ١١","يا أيها الذين آمنوا لا يسخر قوم من قوم عسى أن يكونوا خيرا منهم"],
+ h:["قال رسول الله ﷺ: «المسلم من سلم المسلمون من لسانه ويده»","متفق عليه"],
+ k:"التنمر إيذاء متكرر لشخص بالكلام أو الفعل أو عبر الإنترنت، كالسخرية من شكله أو اسمه أو نشر صوره للاستهزاء. وهو سلوك يترك جروحًا عميقة في نفس الضحية. فإذا رأيت زميلًا يتعرض للتنمر فلا تكن متفرجًا، بل قف معه وأبلغ المعلم. وإن كنت أنت الضحية فلا تسكت.",
+ f:["التنمر الإلكتروني يشمل الرسائل المسيئة ونشر الصور والتعليقات الجارحة.","السخرية من الآخرين نهى عنها القرآن صراحة في سورة الحجرات.","إبلاغ المعلم أو الموجه الطلابي عن التنمر ليس وشاية، بل حماية."],
+ w:"الكلمة الجارحة لا تُنسى، فاختر كلماتك.",
+ s:["ما الذي يجب فعله إذا رأيت زميلًا يتعرض للتنمر؟","أن أقف معه وأبلّغ المعلم أو الموجه الطلابي."]},
+{t:"الذكاء الاصطناعي",
+ q:["البقرة: ٣١","وعلم آدم الأسماء كلها ثم عرضهم على الملائكة فقال أنبئوني بأسماء هؤلاء إن كنتم صادقين"],
+ h:["كان رسول الله ﷺ يقول: «اللهم إني أسألك علما نافعا، ورزقا طيبا، وعملا متقبلا»","رواه ابن ماجه"],
+ k:"الذكاء الاصطناعي من أعظم التقنيات في عصرنا، يساعد في الطب والتعليم والصناعة. ويمكنك أن تستفيد منه في فهم الدروس وتنظيم وقتك. لكنه أداة مساعدة لا تفكر بدلًا عنك، وقد يخطئ. فاستخدمه بذكاء وأمانة، ولا تجعله يكتب واجباتك نيابة عنك، فالهدف أن تتعلم أنت.",
+ f:["أُنشئت الهيئة السعودية للبيانات والذكاء الاصطناعي «سدايا» عام ٢٠١٩م.","أدوات الذكاء الاصطناعي قد تقدم معلومات خاطئة، لذلك يجب التحقق منها.","الذكاء الاصطناعي يتعلم من كميات ضخمة من البيانات."],
+ w:"الآلة تجيب، لكن الإنسان هو من يسأل السؤال الصحيح.",
+ s:["ما اسم الجهة السعودية المختصة بالبيانات والذكاء الاصطناعي؟","الهيئة السعودية للبيانات والذكاء الاصطناعي «سدايا»."]},
+{t:"خصوصيتك حياتك",
+ q:["النور: ٢٧","يا أيها الذين آمنوا لا تدخلوا بيوتا غير بيوتكم حتى تستأنسوا وتسلموا على أهلها"],
+ h:["قال رسول الله ﷺ: «إياكم والظن فإن الظن أكذب الحديث، ولا تحسسوا ولا تجسسوا»","متفق عليه"],
+ k:"علمنا الإسلام احترام خصوصية الآخرين، فلا ندخل بيتًا إلا بإذن، ولا نتجسس على أحد. وفي العالم الرقمي يعني ذلك ألا نصور الناس دون إذنهم، ولا ننشر محادثاتهم الخاصة، ولا نفتح أجهزتهم. وكما تحب أن تُحترم خصوصيتك، احترم خصوصية غيرك.",
+ f:["تصوير الأشخاص ونشر صورهم دون إذنهم مخالفة يعاقب عليها النظام في المملكة.","صدر ف
+  q:["القصص: ٧٧","وابتغ فيما آتاك الله الدار الآخرة ولا تنس نصيبك من الدنيا وأحسن كما أحسن الله إليك"],
+ h:["قال رسول الله ﷺ لحنظلة: «ولكن يا حنظلة ساعة وساعة»","رواه مسلم"],
+ k:"اللعب حاجة طبيعية، والألعاب الإلكترونية قد تكون ممتعة ومفيدة إذا أحسنّا اختيارها وحددنا وقتها. لكن المشكلة حين تأخذ وقت الصلاة والمذاكرة والنوم والأسرة. فاجعل لنفسك ساعة للجد وساعة للترويح، واختر ألعابًا مناسبة لعمرك، واحذر من الغرباء في الألعاب الجماعية.",
+ f:["تستضيف الرياض بطولة كأس العالم للرياضات الإلكترونية منذ عام ٢٠٢٤م.","لكل لعبة تصنيف عمري يوضح الفئة المناسبة لها.","بعض الألعاب تحتوي على محادثات مع غرباء، فيجب الحذر فيها."],
+ w:"خير الأمور أوسطها.",
+ s:["ماذا قال النبي ﷺ لحنظلة؟","ولكن يا حنظلة ساعة وساعة."]},
+{t:"لغة المستقبل",
+ q:["السجدة: ٧","الذي أحسن كل شيء خلقه وبدأ خلق الإنسان من طين"],
+ h:["قال رسول الله ﷺ: «إن الله كتب الإحسان على كل شيء»","رواه مسلم"],
+ k:"البرمجة هي اللغة التي تُكتب بها التطبيقات والمواقع والألعاب التي نستخدمها كل يوم. وتعلمها لم يعد صعبًا، بل يمكنك أن تبدأ اليوم من جوالك أو حاسبك. والبرمجة تعلمك التفكير المنطقي وحل المشكلات والصبر. فلا تكن مستهلكًا للتقنية فقط، بل كن صانعًا لها.",
+ f:["تُعد آدا لوفلايس أول من كتب برنامجًا حاسوبيًا في التاريخ في القرن التاسع عشر.","لغة «بايثون» من أشهر لغات البرمجة للمبتدئين.","البرمجة تنمي مهارات التفكير المنطقي وحل المشكلات."],
+ w:"كن صانعًا للتقنية، لا مستهلكًا لها فقط.",
+ s:["من يُعد أول من كتب برنامجًا حاسوبيًا في التاريخ؟","آدا لوفلايس."]},
+{t:"خدماتك بضغطة زر",
+ q:["البقرة: ١٨٥","يريد الله بكم اليسر ولا يريد بكم العسر"],
+ h:["قال رسول الله ﷺ: «يسروا ولا تعسروا، وبشروا ولا تنفروا»","متفق عليه"],
+ k:"قبل سنوات كان إنجاز معاملة يحتاج إلى أيام من المراجعات، واليوم تُنجز في دقائق من جوالك. فمنصات مثل أبشر وتوكلنا ونور ومدرستي سهلت حياتنا كثيرًا. وهذا التحول الرقمي من ثمار رؤية المملكة. فلنتعلم استخدامها بأمان، ولنساعد كبار السن في أسرنا على الاستفادة منها.",
+ f:["منصة «أبشر» تقدم خدمات وزارة الداخلية إلكترونيًا.","نظام «نور» تُعرض فيه نتائج الطلاب ودرجاتهم.","حققت المملكة مراتب متقدمة عالميًا في مؤشرات الحكومة الرقمية."],
+ w:"التقنية وُجدت لتيسير الحياة، فاستخدمها لذلك.",
+ s:["ما النظام الذي تُعرض فيه نتائج الطلاب؟","نظام نور."]},
+{t:"نحو الفضاء",
+ q:["الرحمن: ٣٣","يا معشر الجن والإنس إن استطعتم أن تنفذوا من أقطار السماوات والأرض فانفذوا لا تنفذون إلا بسلطان"],
+ h:["قال رسول الله ﷺ: «إن الله جميل يحب الجمال»","رواه مسلم"],
+ k:"منذ القدم والإنسان ينظر إلى السماء متأملًا في عظمة خلق الله. واليوم أصبح السفر إلى الفضاء حقيقة، ووصل إليه أبناء وبنات هذا الوطن. وعلم الفضاء يحتاج إلى الرياضيات والفيزياء والصبر. فمن يدري، ربما يكون أحد الواقفين هنا اليوم رائد فضاء في المستقبل.",
+ f:["الأمير سلطان بن سلمان أول رائد فضاء عربي مسلم، صعد إلى الفضاء عام ١٩٨٥م.","ريانة برناوي أول رائدة فضاء سعودية، صعدت إلى محطة الفضاء الدولية عام ٢٠٢٣م.","تحتاج أشعة الشمس إلى نحو ثماني دقائق لتصل إلى الأرض."],
+ w:"السماء ليست الحد، بل البداية.",
+ s:["من أول رائد فضاء عربي مسلم؟","الأمير سلطان بن سلمان."]}
+]});
+</script>
+<script>
+window.RADIO = window.RADIO || [];
+RADIO.push({c:"النجاح وتطوير الذات", e:"🚀", items:[
+{t:"همّة تعانق السماء",
+ q:["النجم: ٣٩ – ٤١","وأن ليس للإنسان إلا ما سعى ۝ وأن سعيه سوف يرى ۝ ثم يجزاه الجزاء الأوفى"],
+ h:["قال رسول الله ﷺ: «فإذا سألتم الله فاسألوه الفردوس، فإنه أوسط الجنة وأعلى الجنة»","رواه البخاري"],
+ k:"النبي ﷺ علمنا أن نطلب أعلى درجات الجنة، لا أدناها. وهذا درس في الطموح: لا ترضَ بالقليل وأنت قادر على الكثير. ضع لنفسك هدفًا كبيرًا، ثم قسّمه إلى خطوات صغيرة، واعمل كل يوم خطوة. فليس للإنسان إلا ما سعى، والسعي هو ما يصنع الفرق.",
+ f:["الأهداف الواضحة والمكتوبة أكثر قابلية للتحقيق من الأهداف العامة.","الفردوس أعلى درجات الجنة وأوسطها.","تقسيم الهدف الكبير إلى أهداف صغيرة يجعله أسهل في التنفيذ."],
+ w:"على قدر أهل العزم تأتي العزائم.",
+ s:["ما أعلى درجات الجنة؟","الفردوس."]},
+{t:"ثق بنفسك",
+ q:["آل عمران: ١٣٩","ولا تهنوا ولا تحزنوا وأنتم الأعلون إن كنتم مؤمنين"],
+ h:["قال رسول الله ﷺ: «احرص على ما ينفعك، واستعن بالله ولا تعجز»","رواه مسلم"],
+ k:"الثقة بالنفس تبدأ من الثقة بالله، ثم بمعرفة قدراتك وتطويرها. لا تقارن نفسك بغيرك، فلكل إنسان سرعته وطريقه. وإذا أخطأت فلا تجلد نفسك، بل تعلم وانهض. والطالب الواثق يشارك في الفصل، ويسأل عما لا يعرف، ولا يخاف من الخطأ، لأنه يعرف أن الخطأ طريق التعلم.",
+ f:["الحديث الإيجابي مع النفس يعزز الثقة ويقلل القلق.","المشاركة في الإذاعة والأنشطة من أفضل الطرق لبناء الثقة بالنفس.","المقارنة المستمرة بالآخرين من أكبر أسباب ضعف الثقة."],
+ w:"لا تقارن بدايتك بنهاية غيرك.",
+ s:["أكمل الحديث: «احرص على ما ينفعك…»","واستعن بالله ولا تعجز."]},
+{t:"معًا نصنع الفرق",
+ q:["المائدة: ٢","وتعاونوا على البر والتقوى ولا تعاونوا على الإثم والعدوان واتقوا الله إن الله شديد العقاب"],
+ h:["قال رسول الله ﷺ: «المؤمن للمؤمن كالبنيان يشد بعضه بعضا» وشبك بين أصابعه","متفق عليه"],
+ k:"الإنجازات الكبيرة لا يصنعها شخص واحد، بل فريق متعاون. وفي المدرسة نتعلم العمل الجماعي في المشاريع والأنشطة والمسابقات. والفريق الناجح يحترم آراء أفراده، ويوزع المهام بعدل، ويحتفل بالنجاح معًا. فكن عضوًا فاعلًا في فريقك، ولا تكن عبئًا عليه.",
+ f:["النمل يعمل في فرق منظمة يحمل فيها أضعاف وزنه.","حفر الخندق في غزوة الأحزاب مثال عظيم على العمل الجماعي، شارك فيه النبي ﷺ بنفسه.","أصابع اليد مختلفة، لكنها معًا تصنع قبضة قوية."],
+ w:"يد واحدة لا تصفق.",
+ s:["في أي غزوة حفر المسلمون الخندق؟","غزوة الأحزاب."]},
+{t:"الإتقان عبادة",
+ q:["النمل: ٨٨","صنع الله الذي أتقن كل شيء إنه خبير بما تفعلون"],
+ h:["قال رسول الله ﷺ: «إن الله يحب إذا عمل أحدكم عملا أن يتقنه»","رواه الطبراني والبيهقي"],
+ k:"الإتقان أن تؤدي عملك على أكمل وجه، حتى لو لم يراقبك أحد. الواجب المتقن، والخط الواضح، والمشروع المرتب، كلها صور للإتقان. والعامل المتقن يُحترم في كل مكان، والطالب المتقن يتفوق. فلا ترضَ بأن تنجز عملك بأي طريقة، بل أنجزه بأفضل طريقة.",
+ f:["الحرفيون المسلمون اشتهروا قديمًا بإتقان الخط العربي والزخرفة والعمارة.","الإتقان يوفر الوقت لأنه يقلل الحاجة إلى الإعادة والتصحيح.","مراجعة العمل قبل تسليمه من أهم خطوات الإتقان."],
+ w:"اعمل العمل كأنك ستُحاسب على أدق تفاصيله.",
+ s:["أكمل الحديث: «إن الله يحب إذا عمل أحدكم عملًا…»","أن يتقنه."]},
+{t:"تفاءلوا بالخير",
+ q:["الشرح: ٥ – ٦","فإن مع العسر يسرا ۝ إن مع العسر يسرا"],
+ h:["قال رسول الله ﷺ: «ويعجبني الفأل: الكلمة الحسنة، الكلمة الطيبة»","متفق عليه"],
+ k:"التفاؤل نظارة جميلة ترى بها الحياة، فالمتفائل يرى في كل مشكلة فرصة، والمتشائم يرى في كل فرصة مشكلة. وقد تكرر في سورة الشرح أن مع العسر يسرًا، فلن يغلب عسر يسرين. فإذا صعبت عليك مادة أو أخفقت في اختبار، فتفاءل وابدأ من جديد، فالقادم أجمل بإذن الله.",
+ f:["ذكر المفسرون أن العسر في الآيتين واحد واليسر اثنان، فلن يغلب عسر يسرين.","التفاؤل يقوي جهاز المناعة ويحسن الصحة النفسية.","كان النبي ﷺ يحب الأسماء الحسنة ويتفاءل بها."],
+ w:"تفاءلوا بالخير تجدوه.",
+ s:["كم مرة تكررت «إن مع العسر يسرا» في سورة الشرح؟","مرتين."]},
+{t:"بادر الآن",
+ q:["البقرة: ١٤٨","ولكل وجهة هو موليها فاستبقوا الخيرات أين ما تكونوا يأت بكم الله جميعا"],
+ h:["قال رسول الله ﷺ: «بادروا بالأعمال»","رواه مسلم"],
+ k:"أكبر عدو للنجاح كلمة «بعدين». بعدين أذاكر، بعدين أبدأ، بعدين أتوب. والأيام تمضي ونحن ننتظر الوقت المناسب الذي لا يأتي. فالمبادر هو من يبدأ الآن ولو بخطوة صغيرة. فلا تؤجل واجب اليوم إلى الغد، فللغد واجباته، وابدأ قبل أن تشعر بالاستعداد الكامل.",
+ f:["التسويف من أكثر أسباب ضعف التحصيل الدراسي.","قاعدة الدقيقتين: إذا كانت المهمة تحتاج أقل من دقيقتين فأنجزها فورًا.","البدء في المهمة ولو لدقائق قليلة يكسر حاجز التأجيل."],
+ w:"لا تؤجل عمل اليوم إلى الغد.",
+ s:["ما المقصود بقاعدة الدقيقتين؟","أن تنجز فورًا أي مهمة تحتاج أقل من دقيقتين."]},
+{t:"كلكم راعٍ",
+ q:["المدثر: ٣٨","كل نفس بما كسبت رهينة"],
+ h:["قال رسول الله ﷺ: «كلكم راع وكلكم مسؤول عن رعيته»","متفق عليه"],
+ k:"تحمّل المسؤولية علامة النضج. فالطالب المسؤول يعترف بتقصيره بدل أن يلوم المعلم أو الظروف، ويحافظ على أدواته، ويهتم بإخوته الصغار. وكل واحد منا مسؤول عن نفسه ووقته ودراسته، وسيُسأل عن ذلك. فلنتوقف عن الأعذار، ولنكن أصحاب مسؤولية.",
+ f:["الاعتذار عند الخطأ دليل قوة لا ضعف.","تحمّل المهام الصغيرة في البيت يبني الشعور بالمسؤولية.","لوم الآخرين يمنع الإنسان من التعلم من أخطائه."],
+ w:"من أصلح نفسه، أصلح الله له شأنه.",
+ s:["أكمل الحديث: «كلكم راع…»","وكلكم مسؤول عن رعيته."]},
+{t:"انهض من جديد",
+ q:["البقرة: ٢١٦","وعسى أن تكرهوا شيئا وهو خير لكم وعسى أن تحبوا شيئا وهو شر لكم والله يعلم وأنتم لا تعلمون"],
+ h:["قال رسول الله ﷺ: «لا يلدغ المؤمن من جحر واحد مرتين»","متفق عليه"],
+ k:"الفشل ليس نهاية الطريق، بل محطة نتعلم منها. كل الناجحين فشلوا مرات قبل أن ينجحوا، لكنهم لم يستسلموا. فإذا حصلت على درجة لا ترضيك، فاسأل نفسك: أين أخطأت؟ وكيف أتحسن؟ ثم انهض وحاول مرة أخرى. والمؤمن يتعلم من خطئه ولا يكرره.",
+ f:["توماس إديسون قال إنه لم يفشل بل وجد آلاف الطرق التي لا تعمل.","كثير من الناجحين في العالم واجهوا إخفاقات متكررة قبل نجاحهم.","تحليل الأخطاء بعد الاختبار من أفضل طرق التحسن."],
+ w:"السقوط ليس فشلًا، الفشل أن تبقى حيث سقطت.",
+ s:["أكمل الحديث: «لا يلدغ المؤمن…»","من جحر واحد مرتين."]},
+{t:"قائد المستقبل",
+ q:["السجدة: ٢٤","وجعلنا منهم أئمة يهدون بأمرنا لما صبروا وكانوا بآياتنا يوقنون"],
+ h:["قال رسول الله ﷺ: «إذا خرج ثلاثة في سفر فليؤمروا أحدهم»","رواه أبو داود"],
+ k:"القيادة ليست منصبًا، بل مسؤولية وقدوة. والقائد الحقيقي يخدم فريقه، ويستمع لهم، ويتحمل الخطأ قبلهم، ويعطيهم الفضل عند النجاح. وقد قاد أسامة بن زيد جيش المسلمين وهو شاب صغير. فاستعد لتكون قائدًا في مستقبلك، وابدأ بقيادة نفسك أولًا.",
+ f:["أمّر النبي ﷺ أسامة بن زيد على جيش وهو في نحو الثامنة عشرة من عمره.","القيادة مهارة يمكن تعلمها وتطويرها بالممارسة.","مجالس الطلاب والأنشطة المدرسية فرصة لتعلم القيادة."],
+ w:"من لم يقد نفسه، لا يستطيع أن يقود غيره.",
+ s:["من الصحابي الشاب الذي أمّره النبي ﷺ على جيش؟","أسامة بن زيد رضي الله عنهما."]},
+{t:"فن الحوار",
+ q:["النحل: ١٢٥","ادع إلى سبيل ربك بالحكمة والموعظة الحسنة وجادلهم بالتي هي أحسن"],
+ h:["قال رسول الله ﷺ: «إن الرفق لا يكون في شيء إلا زانه، ولا ينزع من شيء إلا شانه»","رواه مسلم"],
+ k:"الحوار الناجح يبدأ بالإنصات، فالله خلق لنا أذنين ولسانًا واحدًا. والمحاور الجيد يحترم الرأي الآخر، ولا يرفع صوته، ولا يقاطع، ويبحث عن الحق لا عن الانتصار. وما أجمل أن نختلف في الرأي ونبقى إخوة، فالاختلاف لا يفسد للود قضية.",
+ f:["حسن الإنصات من أهم مهارات التواصل.","رفع الصوت في الحوار لا يقوي الحجة بل يضعفها.","مركز الملك عبدالعزيز للحوار الوطني يُعنى بنشر ثقافة الحوار في المملكة."],
+ w:"الاختلاف في الرأي لا يفسد للود قضية.",
+ s:["لماذا قيل إن الله خلق لنا أذنين ولسانًا واحدًا؟","لنستمع أكثر مما نتكلم."]}
+]});
+</script>
+<script>
+window.RADIO = window.RADIO || [];
+RADIO.push({c:"الأسرة والمجتمع", e:"🏡", items:[
+{t:"وبالوالدين إحسانًا",
+ q:["الإسراء: ٢٣","وقضى ربك ألا تعبدوا إلا إياه وبالوالدين إحسانا إما يبلغن عندك الكبر أحدهما أو كلاهما فلا تقل لهما أف ولا تنهرهما وقل لهما قولا كريما"],
+ h:["قال رسول الله ﷺ: «رضا الرب في رضا الوالد، وسخط الرب في سخط الوالد»","رواه الترمذي"],
+ k:"والداك هما سبب وجودك بعد الله، تعبا لتكبر، وسهرا لتنام، وحرما نفسيهما ليعطياك. وبرهما من أعظم الأعمال بعد توحيد الله. ومن صور البر: الكلمة الطيبة، والطاعة في المعروف، وخفض الصوت، والدعاء لهما. فاجعل نجاحك هدية لوالديك، ولا تنسَ أن ترفع يديك بالدعاء لهما.",
+ f:["قرن الله بر الوالدين بعبادته في أكثر من موضع في القرآن.","سُئل النبي ﷺ: أي العمل أحب إلى الله؟ فقال: الصلاة على وقتها، ثم بر الوالدين.","الأم تستحق البر ثلاث مرات قبل الأب كما في الحديث الصحيح."],
+ w:"برّ والديك، يبرّك أبناؤك.",
+ s:["أي العمل أحب إلى الله بعد الصلاة على وقتها؟","بر الوالدين."]},
+{t:"صلة الرحم",
+ q:["النساء: ١","واتقوا الله الذي تساءلون به والأرحام إن الله كان عليكم رقيبا"],
+ h:["قال رسول الله ﷺ: «من أحب أن يبسط له في رزقه، وينسأ له في أثره، فليصل رحمه»","متفق عليه"],
+ k:"الأرحام هم الأقارب: الأجداد والأعمام والأخوال وأبناؤهم. وصلتهم سبب لسعة الرزق وطول العمر. والصلة لا تحتاج إلى كلفة، فاتصال قصير، أو زيارة في الإجازة، أو رسالة تهنئة في العيد، تُدخل السرور على قلوبهم. فلا تجعل الجوال يقطعك عن أقاربك.",
+ f:["الرحم مشتقة من اسم الله «الرحمن» كما في الحديث القدسي.","قطيعة الرحم من كبائر الذنوب.","زيارة الأقارب في الأعياد من العادات الأصيلة في مجتمعنا."],
+ w:"الأقارب جذور الشجرة، فلا تقطعها.",
+ s:["ما فضل صلة الرحم كما في الحديث؟","بسط الرزق والبركة في العمر."]},
+{t:"حق الجار",
+ q:["النساء: ٣٦","واعبدوا الله ولا تشركوا به شيئا وبالوالدين إحسانا وبذي القربى واليتامى والمساكين والجار ذي القربى والجار الجنب"],
+ h:["قال رسول الله ﷺ: «ما زال جبريل يوصيني بالجار حتى ظننت أنه سيورثه»","متفق عليه"],
+ k:"الجار أقرب الناس إليك بعد أهلك، يعرف حالك ويعينك عند الحاجة. وللجار حقوق كثيرة: ألا تؤذيه بصوت مرتفع أو إغلاق طريقه، وأن تهديه وتزوره إذا مرض، وتشاركه أفراحه وأحزانه. ومجتمعنا معروف بإكرام الجار، فلنحافظ على هذه القيمة الجميلة.",
+ f:["الجار ذو القربى هو الجار القريب في النسب، والجار الجنب هو الجار الغريب.","قال النبي ﷺ: «من كان يؤمن بالله واليوم الآخر فليكرم جاره».","إيقاف السيارة أمام بيت الجار وإغلاق طريقه من صور الأذى."],
+ w:"الجار قبل الدار.",
+ s:["ما الفرق بين الجار ذي القربى والجار الجنب؟","ذو القربى القريب في النسب، والجنب الجار الغريب."]},
+{t:"وقّروا كباركم",
+ q:["البقرة: ٨٣","وقولوا للناس حسنا وأقيموا الصلاة وآتوا الزكاة"],
+ h:["قال رسول الله ﷺ: «ليس منا من لم يرحم صغيرنا، ويعرف شرف كبيرنا»","رواه الترمذي"],
+ k:"كبار السن هم بركة البيوت، وأصحاب الخبرة والحكمة. ومن احترامهم أن نقدمهم في الكلام والمجلس، ونقوم لهم، ونخفض أصواتنا أمامهم، ونساعدهم في حاجاتهم. ومن رحمة الصغار أن نعطف عليهم ونعلمهم بلطف. فمجتمع يحترم كباره ويرحم صغاره مجتمع متماسك قوي.",
+ f:["تقديم الأكبر سنًا في الكلام والشرب من الآداب الإسلامية.","تخصص المملكة مقاعد ومواقف لكبار السن وذوي الإعاقة في الأماكن العامة.","الأجداد يحملون تاريخ الأسرة وقصصها، فاستمع لهم."],
+ w:"من لم يحترم الكبير، لن يحترمه الصغير.",
+ s:["أكمل الحديث: «ليس منا من لم يرحم صغيرنا…»","ويعرف شرف كبيرنا."]},
+{t:"العطاء التطوعي",
+ q:["البقرة: ١٨٤","فمن تطوع خيرا فهو خير له وأن تصوموا خير لكم إن كنتم تعلمون"],
+ h:["قال رسول الله ﷺ: «والله في عون العبد ما كان العبد في عون أخيه»","رواه مسلم"],
+ k:"التطوع أن تقدم من وقتك وجهدك لخدمة الآخرين دون مقابل. وهو يملأ القلب سعادة، ويبني الشخصية، ويقوي المجتمع. ويمكنك أن تتطوع في المسجد، أو في جمعية خيرية، أو في تنظيم فعالية مدرسية، أو حتى في مساعدة زميلك. وقد جعلت رؤية المملكة الوصول إلى مليون متطوع من أهدافها.",
+ f:["من أهداف رؤية المملكة ٢٠٣٠ الوصول إلى مليون متطوع.","المنصة الوطنية للعمل التطوعي تتيح التسجيل في الفرص التطوعية.","يوافق اليوم العالمي للتطوع الخامس من ديسمبر."],
+ w:"أسعد الناس من أسعد الناس.",
+ s:["كم متطوعًا تستهدف رؤية المملكة ٢٠٣٠ الوصول إليه؟","مليون متطوع."]},
+{t:"قل لي من تصاحب",
+ q:["الزخرف: ٦٧","الأخلاء يومئذ بعضهم لبعض عدو إلا المتقين"],
+ h:["قال رسول الله ﷺ: «مثل الجليس الصالح والسوء كحامل المسك ونافخ الكير»","متفق عليه"],
+ k:"الصديق مرآة صديقه، ويؤثر فيه دون أن يشعر. فالصديق الصالح يعينك على الخير، ويذكرك بالصلاة، ويشجعك على المذاكرة، وينصحك إذا أخطأت. أما صديق السوء فيجرّك إلى ما يضرك ولو بعد حين. فاختر أصدقاءك بعناية، فهم جزء من مستقبلك.",
+ f:["الكير هو الأداة التي ينفخ بها الحداد النار.","يقول المثل: «قل لي من تصاحب أقل لك من أنت».","الأصدقاء من أكثر المؤثرين في سلوك المراهق وقراراته."],
+ w:"الصاحب ساحب.",
+ s:["بماذا شبّه النبي ﷺ الجليس الصالح؟","بحامل المسك."]},
+{t:"أفشوا السلام",
+ q:["النساء: ٨٦","وإذا حييتم بتحية فحيوا بأحسن منها أو ردوها إن الله كان على كل شيء حسيبا"],
+ h:["قال رسول الله ﷺ: «أولا أدلكم على شيء إذا فعلتموه تحاببتم؟ أفشوا السلام بينكم»","رواه مسلم"],
+ k:"السلام تحية أهل الجنة، وكلمة بسيطة تزرع المحبة في القلوب. فلنفشِ السلام على من عرفنا ومن لم نعرف، على المعلم والزميل والعامل. وكم من خلاف بين اثنين ذاب بكلمة «السلام عليكم»! وخير المتخاصمين الذي يبدأ بالسلام.",
+ f:["أكمل صيغ السلام: السلام عليكم ورحمة الله وبركاته.","ابتداء السلام سنة، ورده واجب.","يسلّم الصغير على الكبير، والمار على القاعد، والقليل على الكثير."],
+ w:"السلام مفتاح القلوب.",
+ s:["ما حكم ابتداء السلام وما حكم رده؟","ابتداؤه سنة، ورده واجب."]},
+{t:"سلامتك أولًا",
+ q:["النساء: ٢٩","ولا تقتلوا أنفسكم إن الله كان بكم رحيما"],
+ h:["قال رسول الله ﷺ: «إياكم والجلوس في الطرقات… فأعطوا الطريق حقه»","متفق عليه"],
+ k:"الحوادث المرورية تخطف كل عام أرواحًا كثيرة، وأغلبها بسبب السرعة أو استخدام الجوال أثناء القيادة. وقبل أن تقود سيارة يجب أن تحصل على الرخصة وتلتزم بالأنظمة. وكراكب، اربط حزام الأمان دائمًا. وكماشٍ، اعبر من الأماكن المخصصة. فالطريق للجميع، والسلامة مسؤولية الجميع.",
+ f:["حزام الأمان يقلل خطر الوفاة في الحوادث بشكل كبير.","استخدام الجوال أثناء القيادة من أكثر أسباب الحوادث.","يرصد نظام «ساهر» المخالفات المرورية آليًا في المملكة."],
+ w:"أن تصل متأخرًا خير من ألا تصل.",
+ s:["ما اسم النظام الذي يرصد المخالفات المرورية آليًا في المملكة؟","نظام ساهر."]},
+{t:"ما نقص مال من صدقة",
+ q:["البقرة: ٢٦١","مثل الذين ينفقون أموالهم في سبيل الله كمثل حبة أنبتت سبع سنابل في كل سنبلة مائة حبة والله يضاعف لمن يشاء"],
+ h:["قال رسول الله ﷺ: «ما نقصت صدقة من مال»","رواه مسلم"],
+ k:"الصدقة لا تنقص المال، بل تزيده بركة. وهي لا تقتصر على المال، فالابتسامة صدقة، وإماطة الأذى صدقة، والكلمة الطيبة صدقة. ويمكنك أن تتصدق من مصروفك ولو بريال، فالقليل الدائم خير من الكثير المنقطع. وتذكر أن الصدقة تطفئ غضب الرب وتدفع البلاء.",
+ f:["منصة «إحسان» الوطنية تتيح التبرع للمحتاجين بشكل موثوق.","مثل الآية: الحبة الواحدة تصبح سبعمئة حبة.","اتقوا النار ولو بشق تمرة، كما قال النبي ﷺ."],
+ w:"اليد العليا خير من اليد السفلى.",
+ s:["كم حبة تصبح الحبة الواحدة في مثل آية الإنفاق؟","سبعمئة حبة."]},
+{t:"ابتسم",
+ q:["النمل: ١٩","فتبسم ضاحكا من قولها وقال رب أوزعني أن أشكر نعمتك التي أنعمت علي وعلى والدي"],
+ h:["قال رسول الله ﷺ: «تبسمك في وجه أخيك لك صدقة»","رواه الترمذي"],
+ k:"الابتسامة لغة عالمية يفهمها الجميع، لا تكلفك شيئًا لكنها تعطي الكثير. ابتسامة في وجه زميلك صباحًا قد تغير يومه كله. وقد كان النبي ﷺ كثير التبسم، يقول جرير بن عبدالله: ما رآني إلا تبسم في وجهي. فابدأ يومك بابتسامة، وانشر الفرح من حولك.",
+ f:["الابتسامة تساعد على تخفيف التوتر وتحسين المزاج.","الابتسامة معدية، فمن يراك تبتسم يميل إلى الابتسام.","قال جرير بن عبدالله: ما رآني رسول الله ﷺ إلا تبسم في وجهي، متفق عليه."],
+ w:"ابتسم، فالحياة أجمل بابتسامتك.",
+ s:["ما فضل التبسم في وجه أخيك؟","لك به صدقة."]}
+]});
+</script>
+<script>
+{
+const R = window.RADIO || [];
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ar = n => String(n).replace(/\d/g, d => "٠١٢٣٤٥٦٧٨٩"[d]);
+const ALL = R.flatMap((c, ci) => c.items.map((it, ii) => ({...it, ci, ii, cat:c.c, e:c.e})));
+const INTRO = [
+  t => `بسم الله الرحمن الرحيم، والحمد لله رب العالمين، والصلاة والسلام على أشرف الأنبياء والمرسلين، نبينا محمد وعلى آله وصحبه أجمعين.\nسعادة مدير المدرسة، المعلمين الأفاضل، زملائي الطلاب، السلام عليكم ورحمة الله وبركاته.\nصباح الخير والأمل، يسعدنا أن نقدم لكم إذاعتنا المدرسية لهذا اليوم بعنوان «${t}».`,
+  t => `بسم الله نبدأ، وعلى بركته نسير، والصلاة والسلام على البشير النذير.\nأسعد الله صباحكم بكل خير، مديرنا الفاضل، ومعلمينا الكرام، وزملائي الأعزاء.\nنلتقي بكم في هذا الصباح المشرق مع إذاعة مدرستنا، وموضوعنا اليوم: «${t}».`,
+  t => `الحمد لله الذي علم بالقلم، علم الإنسان ما لم يعلم، والصلاة والسلام على معلم البشرية الخير.\nالسلام عليكم ورحمة الله وبركاته، صباحكم علم ونور.\nيطيب لنا أن نقف بين أيديكم في إذاعتنا الصباحية، التي نتحدث فيها عن «${t}».`
 ];
-var app=document.getElementById('app');
-function q(s){return 'سورة '+s.replace(/ (?=[٠-٩\-]+$)/,': ')}
-function bc(si,bi){
- var p=S[si].d[bi].split('|'),t=p[0];
- var seg=[
- ['افتتاح الإذاعة','بسم الله الرحمن الرحيم، الحمد لله رب العالمين، والصلاة والسلام على أشرف الأنبياء والمرسلين، نبينا محمد وعلى آله وصحبه أجمعين. أيها الطلاب الأعزاء، السلام عليكم ورحمة الله وبركاته، صباح الخير والنشاط، نرحب بكم في إذاعة ثانوية الشقيقة، وحديثنا اليوم عن: «'+t+'».'],
- ['تلاوة عطرة','نستمع إلى آيات بينات من الذكر الحكيم، من '+q(p[1])+'، يتلوها الطالب: ................'],
- ['حديث شريف','يقرأ الطالب: ................ قال رسول الله ﷺ: '+p[2]+'.'],
- ['كلمة الصباح',p[3]+' نسأل الله أن ينفعنا بما نسمع.'],
- ['فقرة للنقاش','سؤال لطلابنا: كيف يمكنني أن أطبق «'+t+'» في يومي هذا داخل المدرسة وخارجها؟ يجيب طالبان أو ثلاثة.'],
- ['دعاء','اللهم علمنا ما ينفعنا، وانفعنا بما علمتنا، وزدنا علما. اللهم احفظ بلادنا وولاة أمرنا، وبارك لنا في أعمارنا وأوقاتنا. آمين.'],
- ['كلمة الإدارة','يتحدث مدير المدرسة الأستاذ عيد حرمل، أو من ينوب عنه، بتوجيهات اليوم.'],
- ['الختام والنشيد الوطني','نشكر لكم حسن الاستماع والانتباه، وإلى لقاء جديد بإذن الله. والسلام عليكم ورحمة الله وبركاته. وننتقل الآن إلى النشيد الوطني: «سارعي للمجد والعلياء».']];
- var h='<article class="bc"><div class="ph">إذاعة ثانوية الشقيقة · مدير المدرسة: عيد حرمل · عمل الطالب: سعد بجاد</div><p class="hd">'+S[si].n+' — الإذاعة '+(bi+1)+'</p><h2>'+t+'</h2>';
- seg.forEach(function(s,i){h+='<div class="seg"><h4>'+(i+1)+'. '+s[0]+'</h4><p>'+s[1]+'</p></div>'});
- return h+'</article>';
+const OUTRO = [
+  t => `وبهذا نصل إلى ختام إذاعتنا عن «${t}»، نسأل الله أن نكون قد وُفّقنا في تقديمها، وأن ينفعنا بما سمعنا.\nنشكر لكم حسن استماعكم، ونلقاكم في إذاعة قادمة بإذن الله.\nسبحانك اللهم وبحمدك، أشهد أن لا إله إلا أنت، أستغفرك وأتوب إليك.\nوالسلام عليكم ورحمة الله وبركاته.`,
+  t => `في ختام إذاعتنا، نرجو أن يكون موضوع «${t}» قد ترك في نفوسكم أثرًا طيبًا.\nشكرًا لمديرنا ومعلمينا على دعمهم، وشكرًا لكم على إنصاتكم.\nوختام مجلسنا: سبحانك اللهم وبحمدك، أشهد أن لا إله إلا أنت، أستغفرك وأتوب إليك.\nوالسلام عليكم ورحمة الله وبركاته.`,
+  t => `وهكذا نختم إذاعتنا عن «${t}»، داعين الله أن يجعل يومنا يوم خير وتوفيق.\nنشكركم على حسن الإصغاء، وإلى لقاء قريب.\nسبحان ربك رب العزة عما يصفون، وسلام على المرسلين، والحمد لله رب العالمين.\nوالسلام عليكم ورحمة الله وبركاته.`
+];
+function parts(b){
+  const k = (b.ci * 10 + b.ii) % 3;
+  return [
+    {h:"المقدمة", p:INTRO[k](b.t)},    {h:"القرآن الكريم", p:`نستهل إذاعتنا بآيات من الذكر الحكيم يتلوها علينا الطالب: …\nأعوذ بالله من الشيطان الرجيم:\n﴿${b.q[1]}﴾`, src:`سورة ${b.q[0]}`, cls:"quran"},
+    {h:"الحديث الشريف", p:`ومع حديث المصطفى ﷺ يقدمه الطالب: …\n${b.h[0]}`, src:b.h[1]},
+    {h:"كلمة الصباح", p:`وكلمة الصباح عن «${b.t}» يلقيها الطالب: …\n${b.k}`},
+    {h:"هل تعلم؟", list:b.f, p:"وننتقل إلى فقرة «هل تعلم» مع الطالب: …"},
+    {h:"حكمة اليوم", p:`وحكمة اليوم يقدمها الطالب: …\n«${b.w}»`},
+    {h:"سؤال الإذاعة", p:`ونختم فقراتنا بسؤال الإذاعة:\n${b.s[0]}`, src:`الإجابة: ${b.s[1]}`},
+    {h:"الخاتمة", p:OUTRO[k](b.t)},
+  ];
 }
+const br = s => esc(s).replace(/\n/g, "<br>");
+let cur = -1, openCat = -1;
+
+function cats(){
+  $("cats").innerHTML = R.map((c, i) => `<button class="cat ${i===openCat?"on":""}" data-c="${i}"><div class="e">${c.e}</div><b>${esc(c.c)}</b><small>${ar(c.items.length)} إذاعات</small></button>`).join("");
+}
+function itemRow(b){
+  const idx = ALL.indexOf(b);
+  return `<button class="ritem" data-i="${idx}"><span class="n">${ar(b.ii+1)}</span><span class="tt">${esc(b.t)}<small>${b.e} ${esc(b.cat)}</small></span><span class="go">‹</span></button>`;
+}
+function showCat(i){
+  openCat = i; $("rsearch").value = ""; cats();
+  const c = R[i];
+  $("rwrap").innerHTML = `<div class="rhead"><b>${c.e} ${esc(c.c)}</b><button id="rBack">إخفاء</button></div><div class="rlist">${ALL.filter(b=>b.ci===i).map(itemRow).join("")}</div>`;
+  $("rBack").onclick = () => { openCat = -1; cats(); $("rwrap").innerHTML = ""; };
+}
+function search(q){
+  q = q.trim();
+  if (!q) { openCat >= 0 ? showCat(openCat) : ($("rwrap").innerHTML = ""); return; }
+  const hits = ALL.filter(b => (b.t + " " + b.cat + " " + b.k).includes(q));
+  $("rwrap").innerHTML = `<div class="rhead"><b>نتائج البحث (${ar(hits.length)})</b></div><div class="rlist">${hits.length ? hits.map(itemRow).join("") : '<p style="color:var(--muted)">لا توجد نتائج، جرّب كلمة أخرى.</p>'}</div>`;
+}
+function open(i){
+  cur = i; const b = ALL[i];
+  $("rTtl").textContent = b.t;
+  $("rDoc").innerHTML = `<div class="cap">${b.e} ${esc(b.cat)} · إذاعة ${ar(b.ii+1)}</div><h3>${esc(b.t)}</h3>` +
+    parts(b).map(p => `<div class="para ${p.cls||""}"><h4>${p.h}</h4><p>${br(p.p)}</p>${p.list?`<ul>${p.list.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}${p.src?`<p class="src">${esc(p.src)}</p>`:""}</div>`).join("");
+  $("rBody").scrollTop = 0;
+  $("reader").hidden = false; document.body.classList.add("reading");
+}
+function close(){ $("reader").hidden = true; document.body.classList.remove("reading"); }
+function plain(b){
+  return `إذاعة: ${b.t}\n\n` + parts(b).map(p => `【${p.h}】\n${p.p}${p.list?"\n"+p.list.map(x=>"• "+x).join("\n"):""}${p.src?"\n("+p.src+")":""}`).join("\n\n");
+}
+
+$("cats").onclick = e => { const t = e.target.closest("[data-c]"); if (t) showCat(+t.dataset.c); };
+$("rwrap").onclick = e => { const t = e.target.closest("[data-i]"); if (t) open(+t.dataset.i); };
+$("rsearch").oninput = e => search(e.target.value);
+$("rClose").onclick = close;
+$("rPrev").onclick = () => open((cur - 1 + ALL.length) % ALL.length);
+$("rNext").onclick = () => open((cur + 1) % ALL.length);
+$("rCopy").onclick = async () => {
+  const btn = $("rCopy");
+  try { await navigator.clipboard.writeText(plain(ALL[cur])); btn.textContent = "✓ تم النسخ"; }
+  catch(e) { btn.textContent = "تعذّر النسخ"; }
+  setTimeout(() => btn.textContent = "نسخ الإذاعة", 2000);
+};
+$("rPrint").onclick = () => { try { window.print(); } catch(e){} };
+addEventListener("keydown", e => {
+  if ($("reader").hidden) return;
+  if (e.key === "Escape") close();
+  if (e.key === "ArrowLeft") $("rNext").click();
+  if (e.key === "ArrowRight") $("rPrev").click();
+});
+cats();
+}
+</script>
+
+<script>
+{
+const EV = [
+  {t:"بداية العام الدراسي", type:"study", s:"2026-08-23", h:"١٠ ربيع الأول ١٤٤٨هـ"},
+  {t:"إجازة اليوم الوطني ٩٦", type:"holiday", s:"2026-09-23", e:"2026-09-26", h:"١٢ – ١٥ ربيع الآخر"},
+  {t:"اختبارات الفترة الأولى", type:"exam", s:"2026-10-11", h:"٣٠ ربيع الآخر"},
+  {t:"إجازة الخريف", type:"holiday", s:"2026-11-20", e:"2026-11-28", h:"١٠ – ١٨ جمادى الآخرة"},
+  {t:"إجازة إضافية", type:"holiday", s:"2026-11-29", h:"١٩ جمادى الآخرة"},
+  {t:"اختبارات الفترة الثانية", type:"exam", s:"2026-12-06", h:"٢٦ جمادى الآخرة"},
+  {t:"الاختبارات النهائية – الفصل الأول", type:"exam", s:"2027-01-03", h:"٢٥ رجب"},
+  {t:"إجازة إضافية", type:"holiday", s:"2027-01-07", h:"٢٩ رجب", exp:1},
+  {t:"إجازة منتصف العام", type:"holiday", s:"2027-01-08", e:"2027-01-16", h:"٣٠ رجب – ٨ شعبان"},
+  {t:"بداية الفصل الدراسي الثاني", type:"study", s:"2027-01-17", h:"٩ شعبان", exp:1},
+  {t:"إجازة يوم التأسيس", type:"holiday", s:"2027-02-19", e:"2027-02-22", h:"١٢ – ١٥ رمضان"},
+  {t:"إجازة عيد الفطر", type:"holiday", s:"2027-02-26", e:"2027-03-14", h:"١٩ رمضان – ٥ شوال", exp:1},
+  {t:"إجازة إضافية", type:"holiday", s:"2027-04-11", h:"٤ ذو القعدة", exp:1},
+  {t:"إجازة عيد الأضحى", type:"holiday", s:"2027-05-07", e:"2027-05-22", h:"١ – ١٦ ذو الحجة"},
+  {t:"بداية إجازة نهاية العام", type:"holiday", s:"2027-06-24", h:"١٩ محرم ١٤٤٩هـ"},
+];
+const YEAR_START = "2026-08-23", YEAR_END = "2027-06-24";
+// ===== إعدادات الدوام (عدّلها حسب إدارة التعليم) =====
+const WINTER_FROM = "2026-11-01", WINTER_TO = "2027-02-07";   // فترة الدوام الشتوي
+const START = { winter:"07:30", summer:"06:30" };              // وقت الاصطفاف الصباحي
+const PLAN = [ ["الاصطفاف الصباحي",15,1],["الحصة الأولى",45],["الحصة الثانية",45],["الحصة الثالثة",45],["الفسحة",25,1],
+  ["الحصة الرابعة",45],["الحصة الخامسة",45],["الصلاة",25,1],["الحصة السادسة",45],["الحصة السابعة",45] ];
+const pad = n => String(n).padStart(2,"0");
+const mkBell = st => { let [h,m] = st.split(":").map(Number), t = h*60+m; return PLAN.map(([n,d,br]) => { const a = t; t += d; return {n, a:`${pad(Math.floor(a/60))}:${pad(a%60)}`, b:`${pad(Math.floor(t/60))}:${pad(t%60)}`, br}; }); };
+const BELLS = { winter: mkBell(START.winter), summer: mkBell(START.summer) };
+const seasonOf = s => (s >= WINTER_FROM && s <= WINTER_TO) ? "winter" : "summer";
+let viewSeason = null;
+const WIS = [
+  "من جدّ وجد، ومن زرع حصد.",
+  "العلم في الصغر كالنقش على الحجر.",
+  "النجاح رحلة، مو محطة وصول.",
+  "قليلٌ دائم خيرٌ من كثيرٍ منقطع.",
+  "اطلبوا العلم من المهد إلى اللحد.",
+  "لا تؤجّل عمل اليوم إلى الغد.",
+  "الوقت كالسيف، إن لم تقطعه قطعك.",
+  "على قدر أهل العزم تأتي العزائم.",
+  "خير جليسٍ في الزمان كتاب.",
+  "التعب اليوم راحة بكرة.",
+];
+const ICON = {holiday:"🌴", exam:"📝", study:"🏫"};
+const MONTHS = ["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"];
+const DAYS = ["الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت"];
+const $ = id => document.getElementById(id);
+const ar = n => String(n).replace(/\d/g, d => "٠١٢٣٤٥٦٧٨٩"[d]);
+const toDate = (s, end) => new Date(s + (end ? "T23:59:59+03:00" : "T00:00:00+03:00"));
+// "now" in Riyadh as Y-M-D parts
+const riyadh = () => { const p = new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Riyadh",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false}).formatToParts(new Date()); const o={}; p.forEach(x=>o[x.type]=x.value); return {ymd:`${o.year}-${o.month}-${o.day}`, mins:(+o.hour%24)*60 + +o.minute + +o.second/60}; };
+const utc = s => { const [y,m,d] = s.split("-").map(Number); return new Date(Date.UTC(y,m-1,d)); };
+const ymd = dt => dt.toISOString().slice(0,10);
+const fmt = s => { const dt = utc(s); return `${DAYS[dt.getUTCDay()]} ${dt.getUTCDate()} ${MONTHS[dt.getUTCMonth()]} ${dt.getUTCFullYear()}`; };
+const dayWord = n => n === 1 ? "يوم" : n === 2 ? "يومان" : n <= 10 ? "أيام" : "يوم";
+const evOn = s => EV.filter(e => s >= e.s && s <= (e.e || e.s));
+const isHoliday = s => EV.some(e => e.type === "holiday" && s >= e.s && s <= (e.e || e.s));
+
+/* today line */
+function today(){
+  const r = riyadh(), dt = utc(r.ymd);
+  $("tDay").textContent = DAYS[dt.getUTCDay()];
+  try { $("tHijri").textContent = new Intl.DateTimeFormat("ar-SA-u-ca-islamic-umalqura-nu-arab",{day:"numeric",month:"long",year:"numeric"}).format(new Date()); } catch(e){ $("tHijri").textContent = ""; }
+  $("tGreg").textContent = ar(dt.getUTCDate()) + " " + MONTHS[dt.getUTCMonth()] + " " + ar(dt.getUTCFullYear());
+  $("wis").textContent = WIS[Math.floor(dt / 864e5) % WIS.length];
+}
+
+/* stats */
+function stats(){
+  const t = riyadh().ymd;
+  let study = 0;
+  for (let d = utc(t); ymd(d) < YEAR_END; d.setUTCDate(d.getUTCDate()+1)) {
+    const wd = d.getUTCDay(), s = ymd(d);
+    if (wd <= 4 && s >= YEAR_START && !isHoliday(s)) study++;
+  }
+  $("sStudy").textContent = ar(study);
+  const nh = EV.find(e => e.type === "holiday" && e.s > t);
+  $("sHol").textContent = nh ? ar(Math.round((utc(nh.s) - utc(t)) / 864e5)) + " " + dayWord(Math.round((utc(nh.s) - utc(t)) / 864e5)) : "—";
+  const wk = Math.floor((utc(t) - utc(YEAR_START)) / (7*864e5)) + 1;
+  $("sWeek").textContent = t < YEAR_START ? "—" : t >= YEAR_END ? "انتهى" : ar(wk);
+  const pct = Math.min(100, Math.max(0, (utc(t) - utc(YEAR_START)) / (utc(YEAR_END) - utc(YEAR_START)) * 100));
+  $("pPct").textContent = ar(Math.round(pct)) + "٪";
+  $("pBar").style.width = pct + "%";
+}
+
+/* countdown */
+function tick(){
+  const now = new Date();
+  const next = EV.find(e => toDate(e.s) > now);
+  if (!next) { $("nextName").textContent = "انتهى العام الدراسي 🎉"; return; }
+  let diff = Math.max(0, toDate(next.s) - now) / 1000;
+  const d = Math.floor(diff / 86400); diff %= 86400;
+  const h = Math.floor(diff / 3600); diff %= 3600;
+  $("nextName").textContent = ICON[next.type] + " " + next.t;
+  $("cd-d").textContent = ar(d); $("cd-h").textContent = ar(h);
+  $("cd-m").textContent = ar(Math.floor(diff / 60)); $("cd-s").textContent = ar(Math.floor(diff % 60));
+  $("nextDate").textContent = fmt(next.s) + " · " + next.h;
+}
+
+/* bell */
+const tm = s => { const [h,m] = s.split(":").map(Number); return h*60+m; };
+const t12 = s => { let [h,m] = s.split(":").map(Number); return ar(((h+11)%12)+1) + ":" + ar(String(m).padStart(2,"0")); };
+function bell(){
+  const r = riyadh(), wd = utc(r.ymd).getUTCDay(), m = r.mins;
+  const today = seasonOf(r.ymd), shown = viewSeason || today, BELL = BELLS[shown];
+  $("sBadge").textContent = today === "winter" ? "❄️ المدرسة الآن على الدوام الشتوي" : "☀️ المدرسة الآن على الدوام الصيفي";
+  document.querySelectorAll(".stabs button").forEach(b => b.classList.toggle("on", b.dataset.s === shown));
+  $("sNote").textContent = `* الدوام الشتوي من ${fmt(WINTER_FROM)} إلى ${fmt(WINTER_TO)}. الاصطفاف الشتوي ${t12(START.winter)} والصيفي ${t12(START.summer)} صباحًا.` + (shown !== today ? " (تعرض الآن جدول الدوام الآخر للاطلاع فقط)" : "");
+  const off = wd > 4 || isHoliday(r.ymd) || r.ymd < YEAR_START || r.ymd >= YEAR_END;
+  let cur = -1;
+  if (!off && shown === today) cur = BELL.findIndex(p => m >= tm(p.a) && m < tm(p.b));
+  $("plist").innerHTML = BELL.map((p,i) => `<div class="${i===cur?"cur":""} ${p.br?"br":""}"><span>${p.n}</span><span>${t12(p.a)} – ${t12(p.b)}</span></div>`).join("");
+  if (off) {
+    $("nowLbl").textContent = "اليوم";
+    $("nowP").textContent = isHoliday(r.ymd) ? "إجازة 🌴" : wd > 4 ? "عطلة نهاية الأسبوع" : "لا يوجد دوام";
+    $("nowR").textContent = ""; $("nowBar").style.width = "0";
+  } else if (cur >= 0) {
+    const p = BELL[cur], left = Math.ceil(tm(p.b) - m);
+    $("nowLbl").textContent = "الآن";
+    $("nowP").textContent = p.n;
+    $("nowR").textContent = `باقي ${ar(left)} دقيقة`;
+    $("nowBar").style.width = ((m - tm(p.a)) / (tm(p.b) - tm(p.a)) * 100) + "%";
+  } else if (m < tm(BELL[0].a)) {
+    $("nowLbl").textContent = "قبل الدوام";
+    $("nowP").textContent = "صباح الخير ☀️";
+    $("nowR").textContent = `الطابور بعد ${ar(Math.ceil(tm(BELL[0].a) - m))} دقيقة`;
+    $("nowBar").style.width = "0";
+  } else {
+    $("nowLbl").textContent = "بعد الدوام";
+    $("nowP").textContent = "انتهى دوام اليوم";
+    $("nowR").textContent = "نشوفكم بكرة إن شاء الله"; $("nowBar").style.width = "100%";
+  }
+}
+/* list */
+let filter = "all";
 function render(){
- var m=/^s(\d+)(?:-(\d+|all))?$/.exec(location.hash.slice(1)),h='';
- var si=m?+m[1]-1:-1;
- if(si<0||si>9){
-  h='<h2>أقسام الإذاعة</h2><div class="grid">';
-  S.forEach(function(s,i){h+='<a class="card" href="#s'+(i+1)+'"><h3>'+s.n+'</h3><small>١٠ إذاعات كاملة</small></a>'});
-  h+='</div>';
- }else if(!m[2]){
-  h='<p class="crumb"><a href="#">الأقسام</a> / '+S[si].n+'</p><h2>'+S[si].n+'</h2><div class="bar"><button onclick="location.hash=\'s'+(si+1)+'-all\'">عرض القسم كاملا للطباعة</button></div><ol class="list">';
-  S[si].d.forEach(function(d,i){h+='<li><a href="#s'+(si+1)+'-'+(i+1)+'">'+(i+1)+'. '+d.split('|')[0]+'</a></li>'});
-  h+='</ol>';
- }else{
-  var all=m[2]=='all',bi=all?0:+m[2]-1;
-  h='<p class="crumb no-print"><a href="#">الأقسام</a> / <a href="#s'+(si+1)+'">'+S[si].n+'</a></p><div class="bar no-print"><button onclick="window.print()">طباعة / حفظ PDF</button><button class="alt" onclick="location.hash=\'s'+(si+1)+'\'">رجوع</button></div>';
-  if(all)for(var i=0;i<10;i++)h+=bc(si,i);else h+=bc(si,bi);
- }
- app.innerHTML=h;window.scrollTo(0,0);
+  const now = new Date();
+  $("events").innerHTML = EV.filter(e => filter === "all" || e.type === filter).map(e => {
+    const start = toDate(e.s), end = toDate(e.e || e.s, true);
+    const done = now > end, live = now >= start && now <= end;
+    const days = Math.ceil((start - now) / 864e5);
+    const left = done ? `<b>انتهت</b>` : live ? `<b>الآن</b><small>جارية</small>` : `<b>${ar(days)}</b><small>${dayWord(days)}</small>`;
+    const range = e.e ? `${fmt(e.s)} ← ${fmt(e.e)}` : fmt(e.s);
+    return `<div class="ev ${e.type} ${done?"done":""} ${live?"now":""}">
+      <div class="ico">${ICON[e.type]}</div>
+      <div class="info"><div class="t">${e.t}${e.exp?'<span class="tag">متوقع</span>':""}</div><div class="d">${range}<br>${e.h}</div></div>
+      <div class="left">${left}</div></div>`;
+  }).join("");
 }
-window.addEventListener('hashchange',render);render();
+
+/* calendar */
+let cy, cm;
+function cal(){
+  const t = riyadh().ymd;
+  $("calTitle").textContent = MONTHS[cm] + " " + ar(cy);
+  const first = new Date(Date.UTC(cy, cm, 1)).getUTCDay();
+  const n = new Date(Date.UTC(cy, cm+1, 0)).getUTCDate();
+  let h = DAYS.map(d => `<div class="dn">${d.replace("ال","").slice(0,3)}</div>`).join("");
+  for (let i = 0; i < first; i++) h += "<div></div>";
+  for (let d = 1; d <= n; d++) {
+    const s = `${cy}-${String(cm+1).padStart(2,"0")}-${String(d).padStart(2,"0")}`;
+    const wd = (first + d - 1) % 7, evs = evOn(s);
+    let c = "c";
+    if (evs.some(e => e.type === "holiday")) c += " h";
+    else if (evs.some(e => e.type === "exam")) c += " x";
+    else if (evs.length) c += " s";
+    else if (wd > 4) c += " we";
+    if (s === t) c += " td";
+    h += `<div class="${c}" data-s="${s}">${ar(d)}</div>`;
+  }
+  $("cal").innerHTML = h;
+}
+$("cal").onclick = e => {
+  const s = e.target.dataset && e.target.dataset.s; if (!s) return;
+  const evs = evOn(s);
+  $("calInfo").textContent = fmt(s) + (evs.length ? " — " + evs.map(x => ICON[x.type] + " " + x.t).join("، ") : " — يوم عادي");
+};
+$("calPrev").onclick = () => { cm--; if (cm < 0) { cm = 11; cy--; } cal(); };
+$("calNext").onclick = () => { cm++; if (cm > 11) { cm = 0; cy++; } cal(); };
+
+/* controls */
+document.querySelectorAll(".filters [data-f]").forEach(b => b.onclick = () => {
+  document.querySelectorAll(".filters [data-f]").forEach(x => x.classList.remove("on"));
+  b.classList.add("on"); filter = b.dataset.f; render();
+});
+document.querySelectorAll(".viewsw button").forEach(b => b.onclick = () => {
+  document.querySelectorAll(".viewsw button").forEach(x => x.classList.remove("on"));
+  b.classList.add("on");
+  const isCal = b.dataset.v === "cal";
+  $("events").hidden = isCal; $("calView").hidden = !isCal;
+  document.querySelectorAll(".filters [data-f]").forEach(x => x.style.display = isCal ? "none" : "");
+});
+document.querySelectorAll(".stabs button").forEach(b => b.onclick = () => {
+  viewSeason = b.dataset.s === seasonOf(riyadh().ymd) ? null : b.dataset.s; bell();
+});
+$("share").onclick = async () => {
+  try { await navigator.clipboard.writeText(location.href); $("share").textContent = "✓ تم نسخ الرابط"; }
+  catch(e) { $("share").textContent = "انسخ الرابط من شريط العنوان"; }
+  setTimeout(() => $("share").textContent = "🔗 انسخ رابط الموقع", 2500);
+};
+const topBtn = $("top");
+addEventListener("scroll", () => topBtn.classList.toggle("show", scrollY > 600), {passive:true});
+topBtn.onclick = () => scrollTo({top:0, behavior:"smooth"});
+
+const [y0, m0] = riyadh().ymd.split("-").map(Number);
+cy = y0; cm = m0 - 1;
+today(); stats(); tick(); bell(); render(); cal();
+setInterval(tick, 1000);
+setInterval(() => { bell(); render(); }, 30000);
+setInterval(() => { today(); stats(); cal(); }, 600000);
+}
 </script>
 </body>
 </html>
+
+ 
+ 
+   
+   
